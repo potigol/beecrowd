@@ -1,22 +1,16 @@
-var s:= leia_texto
+var entrada := leia_texto
 enquanto não eof faça
-  s := s.selecione(c => c=='(' ou c==')')
-  var a := 0
+  var aberto := 0
   var correto := verdadeiro
-  para i de 1 até s.tamanho faça
-    se s[i] == '(' então
-      a := a + 1
-    senão
-      a := a - 1
-    fim
-    se a < 0 então
-      correto := falso
+  para c em entrada.selecione(x => x == ')' ou x == '(') faça
+    se c == '('
+      então aberto := aberto + 1
+      senão aberto := aberto - 1  correto := correto e aberto >= 0
     fim
   fim
-  se correto e a == 0 então
-    escreva "correct"
-  senão
-    escreva "incorrect"
+  se correto e aberto == 0
+    então escreva "correct"
+    senão escreva "incorrect"
   fim
-  s:= leia_texto
+  entrada := leia_texto
 fim
