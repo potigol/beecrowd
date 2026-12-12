@@ -4,5 +4,5 @@ feliz(n: Inteiro): Lógico
 fim
 
 leia_inteiro
-a = leia_inteiros(" ").mapeie(feliz).selecione(_ == verdadeiro).tamanho
+a = leia_inteiros(" ").selecione(feliz).tamanho
 escreva a
