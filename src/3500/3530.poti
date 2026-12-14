@@ -1,0 +1,10 @@
+n = leia_inteiro
+
+a = leia_inteiros(" ")
+para i de 2 até n-1 faça leia_texto fim
+b = leia_inteiros(" ")
+
+t1 = a[2]-a[3]
+t2 = b[1]+b[3]
+
+escreva t2 - t1
