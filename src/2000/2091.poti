@@ -1,7 +1,7 @@
 f(a: Lista[Texto]): Texto = escolha a
   caso [x]               => x
   caso []                => ""
-  caso x se x[1] <> x[2] => x.cabeca
+  caso x se x[1] <> x[2] => x.cabeça
   caso _                 => f(a.descarte(2))
 fim
 

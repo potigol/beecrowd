@@ -1,7 +1,7 @@
 elementos(f: Texto) = f.divida_quando((a, b) => b >= 'A' e b <= 'Z')
 
 perigoso(formula, experiencia: Lista[Texto]) = formula ==
-  experiencia.descarte_enquanto(_ <> formula.cabeca).pegue(formula.tamanho)
+  experiencia.descarte_enquanto(_ <> formula.cabeça).pegue(formula.tamanho)
 
 n = leia_inteiro
 para i de 1 até n faça

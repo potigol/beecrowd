@@ -28,7 +28,7 @@ para i de 1 até t faça
     x = leia_texto
     y = x.descarte(2).inteiro
     m = montar(posicoes, vogais, consoantes)
-    escolha x.cabeca
+    escolha x.cabeça
       caso '0' => d_v := d_v + y
       caso '1' => d_c := d_c + y
       caso  _  => escreva m(d_v, d_c)

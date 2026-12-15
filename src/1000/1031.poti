@@ -57,11 +57,11 @@ fim
 #  mova(p: Inteiro): Nada
 #    pp = (p-1) mod tamanho + 1
 #    para i de pos até pp-1 faça
-#      esquerda := direita.cabeca::esquerda
+#      esquerda := direita.cabeça::esquerda
 #      direita := direita.cauda
 #    fim
 #    para i de pp até pos-1 faça
-#      direita := esquerda.cabeca::direita
+#      direita := esquerda.cabeça::direita
 #      esquerda := esquerda.cauda
 #    fim
 #    pos := pp

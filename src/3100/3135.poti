@@ -8,6 +8,6 @@ para i de 1 até n faça
 fim
 nomes := nomes.mapeie(_.inverta).selecione(_.tamanho > 0)
 enquanto nomes.tamanho > 0 faça
-  escreva (para m em nomes gere m.cabeca fim).junte(", ")
+  escreva (para m em nomes gere m.cabeça fim).junte(", ")
   nomes := nomes.mapeie(_.cauda).selecione(_.tamanho > 0)
 fim

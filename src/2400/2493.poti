@@ -11,7 +11,7 @@ enquanto t > 0 faça
   var passou := Lista(0, "")
   para i de 1 até t faça
     a = leia_textos(" ")
-    n, eh, r = a[1], a[2].inteiro, a[3].cabeca
+    n, eh, r = a[1], a[2].inteiro, a[3].cabeça
     se não (jogos[eh].contém(r) ou (jogos[eh] == "" e r == 'I')) então passou := n :: passou fim
   fim
   se passou.tamanho == t então

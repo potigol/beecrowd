@@ -1,5 +1,5 @@
 distintas(cartas: Lista[Inteiro]) =
-  cartas.divida_quando(_ <> _).mapeie(_.cabeca)
+  cartas.divida_quando(_ <> _).mapeie(_.cabeça)
 
 var entrada := leia_texto
 enquanto entrada <> "0 0" faça

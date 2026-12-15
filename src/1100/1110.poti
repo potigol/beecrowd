@@ -11,7 +11,7 @@ enquanto n > 0 faça
       cartas := pilha.inverta
       pilha := vazia
     fim
-    topo = cartas.cabeca
+    topo = cartas.cabeça
     cartas := cartas.cauda
     se descartar então
       descartes := topo :: descartes
@@ -22,6 +22,6 @@ enquanto n > 0 faça
   fim
   descartes := impar.pegue((n+1) div 2) + descartes.inverta
   escreva "Discarded cards: {descartes.junte(", ")}"
-  escreva "Remaining card: {(cartas + pilha).cabeca}"
+  escreva "Remaining card: {(cartas + pilha).cabeça}"
   n := leia_inteiro
 fim

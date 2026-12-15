@@ -15,5 +15,5 @@ seres = para i de 1 até n gere
   a = leia_textos(" ")
   Ser(a[1], a[2].inteiro, a[3].inteiro, a[4].inteiro)
 fim
-godofor = seres.ordene(lt).cabeca
+godofor = seres.ordene(lt).cabeça
 escreva godofor.nome

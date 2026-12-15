@@ -4,13 +4,13 @@ n, m = a[1], a[2]
 crivo(nums: Lista[Inteiro]): Lista[Inteiro] = escolha nums
   caso []  => []
   caso num =>
-    c = num.cabeca
+    c = num.cabeça
     c :: crivo(num.selecione(x => x mod c <> 0))
 fim
 ints = para i de 2 até m gere i fim
 primos = crivo(ints).inverta
 
-p1 = primos.descarte_enquanto(_ > n).cabeca
-p2 = primos.descarte_enquanto(_ > m).cabeca
+p1 = primos.descarte_enquanto(_ > n).cabeça
+p2 = primos.descarte_enquanto(_ > m).cabeça
 
 escreva p1 * p2

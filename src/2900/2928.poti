@@ -1,7 +1,7 @@
 n = leia_inteiro
-s = leia_textos(n).mapeie(_.cabeca).junte("")
-r = s.divida_quando(_ <> _).selecione(_.cabeca == '.').mapeie(_.tamanho).ordene.inverta
-se r.tamanho > 0 e r.cabeca > 2 então
+s = leia_textos(n).mapeie(_.cabeça).junte("")
+r = s.divida_quando(_ <> _).selecione(_.cabeça == '.').mapeie(_.tamanho).ordene.inverta
+se r.tamanho > 0 e r.cabeça > 2 então
   escreva "N"
 senão
   escreva r.tamanho

@@ -3,12 +3,12 @@ n, g = a[1], a[2]
 var valores := Lista('Z', 0)
 para i de 1 até n gere
   b = leia_textos(" ")
-  r, v = b[1].cabeca, b[2].inteiro
+  r, v = b[1].cabeça, b[2].inteiro
   valores[r] := v
 fim
 
 x = leia_inteiro
-letras = leia_textos(" ").mapeie(_.cabeca)
+letras = leia_textos(" ").mapeie(_.cabeça)
 
 var saida := 0
 para letra em letras faça

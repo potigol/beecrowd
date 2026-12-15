@@ -1,5 +1,5 @@
 limpe(lista: Lista[Texto]) =
-  lista.ordene.divida_quando(_ <> _).mapeie(_.cabeca)
+  lista.ordene.divida_quando(_ <> _).mapeie(_.cabeça)
 
 var yes, no := Lista(0, "")
 var amigo := ""

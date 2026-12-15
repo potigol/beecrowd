@@ -1,7 +1,7 @@
 c = leia_inteiro
 para i de 1 até c faça
   entrada = leia_inteiros(" ")
-  n = entrada.cabeca
+  n = entrada.cabeça
   nums = entrada.cauda
   soma = nums.injete(0)(_ + _)
   media = soma div n

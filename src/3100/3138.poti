@@ -8,7 +8,7 @@ baloes(lista: Lista[(Texto, Inteiro)]): Lista[(Texto, Inteiro)] =
     se lista[1].primeiro == lista[2].primeiro então
       baloes((lista[1].primeiro, lista[1].segundo + lista[2].segundo) :: lista.descarte(2))
     senão
-      lista.cabeca :: baloes(lista.cauda)
+      lista.cabeça :: baloes(lista.cauda)
     fim
   fim
 

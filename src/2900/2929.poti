@@ -9,11 +9,11 @@ para i de 1 até n faça
       pilha := valor :: pilha
       tamanho := 1
     caso 'U' =>
-      menor = se valor < pilha.cabeca então valor senão pilha.cabeca fim
+      menor = se valor < pilha.cabeça então valor senão pilha.cabeça fim
       pilha := menor :: pilha
      tamanho := tamanho + 1
     caso 'I' se tamanho > 0 =>
-      escreva pilha.cabeca
+      escreva pilha.cabeça
     caso 'O' se tamanho > 0 =>
       pilha := pilha.cauda
       tamanho := tamanho - 1

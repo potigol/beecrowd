@@ -1,6 +1,6 @@
 n = leia_inteiro
 para i de 1 até n faça
   num = leia_inteiros(" ")
-  tomadas = num.cauda.injete(0)(_ + _) - num.cabeca + 1
+  tomadas = num.cauda.injete(0)(_ + _) - num.cabeça + 1
   escreva tomadas
 fim

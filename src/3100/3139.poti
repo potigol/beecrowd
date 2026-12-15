@@ -6,11 +6,11 @@ var soma := d.injete(0)(_ + _)
 var i := 0
 enquanto falta > 0 faça
   se d.divida_quando(_ <> _).tamanho == 1 então
-    i := i + (falta / d.cabeca).teto.inteiro
+    i := i + (falta / d.cabeça).teto.inteiro
     falta := 0
   senão
     proximo = (soma / 30).teto.inteiro
-    soma := soma - d.cabeca + proximo
+    soma := soma - d.cabeça + proximo
     falta := falta - proximo
     d := d.cauda + [proximo]
     i := i + 1
