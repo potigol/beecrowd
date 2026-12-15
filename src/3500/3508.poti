@@ -1,0 +1,5 @@
+s, t = leia_texto
+se s > t
+    então escreva s
+    senão escreva t
+fim

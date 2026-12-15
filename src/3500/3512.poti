@@ -1,0 +1,11 @@
+entrada = leia_inteiros(" ")
+a, y, f, p : Long = entrada[1], entrada[2], entrada[3], entrada[4]
+
+custo_passado = (a mod y) * p
+custo_futuro =  (y - a mod y) * f
+
+se custo_passado < custo_futuro então
+    escreva custo_passado
+senão
+    escreva custo_futuro
+fim
