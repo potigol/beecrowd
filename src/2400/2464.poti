@@ -1,5 +1,5 @@
-alfa = leia_texto.minusculo
-senha = leia_texto.minusculo
+alfa = leia_texto.minúsculo
+senha = leia_texto.minúsculo
 inicio = 'a' - 1
 original = senha.lista
             .mapeie(_.inteiro - inicio)

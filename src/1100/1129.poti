@@ -4,7 +4,7 @@ enquanto n > 0 faça
     respostas = leia_inteiros(" ").mapeie(_ <= 127)
     pretos = respostas.selecione(_ == verdadeiro).tamanho
     se pretos == 1 então
-      escreva "ABCDE"[respostas.posicao(verdadeiro)]
+      escreva "ABCDE"[respostas.posição(verdadeiro)]
     senão
       escreva "*"
     fim

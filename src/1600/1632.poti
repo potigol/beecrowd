@@ -1,6 +1,6 @@
 t = leia_inteiro
 para i de 1 até t faça
-  s = leia_texto.minusculo
+  s = leia_texto.minúsculo
   m = s.lista
        .mapeie(c => se "aeios".contém(c) então 3 senão 2 fim)
        .injete(1)(_ * _)

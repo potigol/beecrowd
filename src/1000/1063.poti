@@ -1,22 +1,22 @@
 var n:= leia_inteiro
 
-enquanto n > 0 faca
+enquanto n > 0 faça
   o, t = leia_textos(" ")
 
   var trem, resultado: Lista[Texto] := []
   var j := 1
 
-  para vagao em o faca
+  para vagao em o faça
     trem := vagao::trem
     resultado := "I"::resultado
-    enquanto trem.tamanho > 0 e trem.cabeça == t[j] faca
+    enquanto trem.tamanho > 0 e trem.cabeça == t[j] faça
       trem := trem.cauda
       resultado := "R"::resultado
       j := j + 1
     fim
   fim
 
-  se trem.tamanho > 0 entao
+  se trem.tamanho > 0 então
     resultado := " Impossible"::resultado 
   fim
   

@@ -1,6 +1,6 @@
 var s := leia_textos(" ")
 enquanto não eof faça
-  aliteracoes = s.mapeie(_.minusculo[1])
+  aliteracoes = s.mapeie(_.minúsculo[1])
                  .divida_quando((a, b) => a <> b)
                  .selecione(_.tamanho > 1)
                  .tamanho

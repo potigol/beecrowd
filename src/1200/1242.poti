@@ -1,20 +1,20 @@
 var rna := leia_texto
 
-enquanto não eof faca
+enquanto não eof faça
   var pilha: Lista[Caractere] := []
   var total := 0
 
-  para base em rna faca
-    se pilha == [] entao
+  para base em rna faça
+    se pilha == [] então
       pilha := base::pilha
-    senao
+    senão
       topo = pilha.cabeça
 
       se (topo == 'B' e base == 'S') ou (topo == 'S' e base == 'B') ou
-         (topo == 'C' e base == 'F') ou (topo == 'F' e base == 'C') entao
+         (topo == 'C' e base == 'F') ou (topo == 'F' e base == 'C') então
         pilha := pilha.cauda
         total := total + 1
-      senao
+      senão
         pilha := base::pilha
       fim
     fim

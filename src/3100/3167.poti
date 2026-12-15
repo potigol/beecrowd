@@ -3,8 +3,8 @@ contém(texto, palavra: Texto) =
   
 entrada = leia_inteiros(" ")
 n, m, p = entrada[1], entrada[2], entrada[3]
-palavras = leia_textos(n).mapeie(_.minusculo)
-letras = leia_textos(m).mapeie(_.minusculo).junte("")
+palavras = leia_textos(n).mapeie(_.minúsculo)
+letras = leia_textos(m).mapeie(_.minúsculo).junte("")
 
 secundaria = para i de 1 até m gere letras[i * (m - 1) + 1] fim.junte("")
 superior = para i de 1 até m-6 gere para j de 1 até m-i gere letras[j * (m - 1) - i + 1] fim.junte("") fim.junte("|")

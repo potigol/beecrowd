@@ -1,7 +1,7 @@
 a = leia_inteiros(" ")
 n, m = a[1], a[2]
-frutas = leia_textos(n).mapeie(_.minusculo)
-linhas = leia_textos(m).mapeie(_.minusculo).junte(" ")
+frutas = leia_textos(n).mapeie(_.minúsculo)
+linhas = leia_textos(m).mapeie(_.minúsculo).junte(" ")
 para fruta em frutas faça
   se linhas.divida(fruta).tamanho > 1 ou
      linhas.divida(fruta.inverta).tamanho > 1 então

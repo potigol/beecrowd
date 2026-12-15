@@ -1,4 +1,4 @@
-d = para i de 'A' até 'Z' gere 2 ^ (1 - "WHQESTX".posicao(i)) fim
+d = para i de 'A' até 'Z' gere 2 ^ (1 - "WHQESTX".posição(i)) fim
 valor(id: Caractere) = d[id - 'A' + 1]
 soma(valor: Caractere => Real) =
   (n: String) => n.lista.mapeie(valor).injete(0.0)(_ + _)

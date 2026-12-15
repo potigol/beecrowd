@@ -39,7 +39,7 @@ enquanto entrada <> [0, 0, 0] faça
 
   se t mod m == 0 então
     escreva solucoes(t, m).junte(" ")
-  senao
+  senão
     escreva ""
   fim
 

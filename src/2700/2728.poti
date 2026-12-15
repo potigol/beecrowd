@@ -1,6 +1,6 @@
 var s := leia_texto
 enquanto não eof faça
-  a = s.minusculo.divida("-")
+  a = s.minúsculo.divida("-")
   cobol = (a[1][1] == 'c' ou a[1][-1] == 'c') e
           (a[2][1] == 'o' ou a[2][-1] == 'o') e
           (a[3][1] == 'b' ou a[3][-1] == 'b') e

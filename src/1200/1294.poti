@@ -1,4 +1,4 @@
-def min(a, b: Real) = se a < b então a senao b fim
+def min(a, b: Real) = se a < b então a senão b fim
 def real(a: Texto) = a.real
 
 var saida: Lista[Texto] := []

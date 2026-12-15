@@ -1,4 +1,4 @@
-s = "|"+leia_texto.minusculo+"|"
+s = "|"+leia_texto.minúsculo+"|"
 a = s.divida("zelda").tamanho
 se a > 1 então
   escreva "Link Bolado"

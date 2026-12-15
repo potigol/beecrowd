@@ -1,7 +1,7 @@
 numeros = ["zero", "um", "dois", "tres", "quatro",
            "cinco","seis", "sete", "oito", "nove"]
 a = leia_texto
-p = numeros.posicao(a) - 1
+p = numeros.posição(a) - 1
 n = numeros[a.inteiro + 1]
 se p >= 0 então
   escreva p

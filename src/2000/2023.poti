@@ -1,7 +1,7 @@
 var ultima := ""
 var a := leia_texto
 enquanto não eof faça
-  se a.maiusculo > ultima.maiusculo então
+  se a.maiúsculo > ultima.maiúsculo então
     ultima := a
   fim
   a := leia_texto
