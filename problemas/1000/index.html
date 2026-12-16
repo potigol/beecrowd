@@ -4379,11 +4379,11 @@
 </span><span id="__span-28-52"><a id="__codelineno-28-52" name="__codelineno-28-52"></a><span class="c1">#  mova(p: Inteiro): Nada</span>
 </span><span id="__span-28-53"><a id="__codelineno-28-53" name="__codelineno-28-53"></a><span class="c1">#    pp = (p-1) mod tamanho + 1</span>
 </span><span id="__span-28-54"><a id="__codelineno-28-54" name="__codelineno-28-54"></a><span class="c1">#    para i de pos até pp-1 faça</span>
-</span><span id="__span-28-55"><a id="__codelineno-28-55" name="__codelineno-28-55"></a><span class="c1">#      esquerda := direita.cabeca::esquerda</span>
+</span><span id="__span-28-55"><a id="__codelineno-28-55" name="__codelineno-28-55"></a><span class="c1">#      esquerda := direita.cabeça::esquerda</span>
 </span><span id="__span-28-56"><a id="__codelineno-28-56" name="__codelineno-28-56"></a><span class="c1">#      direita := direita.cauda</span>
 </span><span id="__span-28-57"><a id="__codelineno-28-57" name="__codelineno-28-57"></a><span class="c1">#    fim</span>
 </span><span id="__span-28-58"><a id="__codelineno-28-58" name="__codelineno-28-58"></a><span class="c1">#    para i de pp até pos-1 faça</span>
-</span><span id="__span-28-59"><a id="__codelineno-28-59" name="__codelineno-28-59"></a><span class="c1">#      direita := esquerda.cabeca::direita</span>
+</span><span id="__span-28-59"><a id="__codelineno-28-59" name="__codelineno-28-59"></a><span class="c1">#      direita := esquerda.cabeça::direita</span>
 </span><span id="__span-28-60"><a id="__codelineno-28-60" name="__codelineno-28-60"></a><span class="c1">#      esquerda := esquerda.cauda</span>
 </span><span id="__span-28-61"><a id="__codelineno-28-61" name="__codelineno-28-61"></a><span class="c1">#    fim</span>
 </span><span id="__span-28-62"><a id="__codelineno-28-62" name="__codelineno-28-62"></a><span class="c1">#    pos := pp</span>
@@ -4559,11 +4559,11 @@
 </span><span id="__span-29-57"><a id="__codelineno-29-57" name="__codelineno-29-57"></a><span class="c1">#  mova(p: Inteiro): Nada</span>
 </span><span id="__span-29-58"><a id="__codelineno-29-58" name="__codelineno-29-58"></a><span class="c1">#    pp = (p-1) mod tamanho + 1</span>
 </span><span id="__span-29-59"><a id="__codelineno-29-59" name="__codelineno-29-59"></a><span class="c1">#    para i de pos até pp-1 faça</span>
-</span><span id="__span-29-60"><a id="__codelineno-29-60" name="__codelineno-29-60"></a><span class="c1">#      esquerda := direita.cabeca::esquerda</span>
+</span><span id="__span-29-60"><a id="__codelineno-29-60" name="__codelineno-29-60"></a><span class="c1">#      esquerda := direita.cabeça::esquerda</span>
 </span><span id="__span-29-61"><a id="__codelineno-29-61" name="__codelineno-29-61"></a><span class="c1">#      direita := direita.cauda</span>
 </span><span id="__span-29-62"><a id="__codelineno-29-62" name="__codelineno-29-62"></a><span class="c1">#    fim</span>
 </span><span id="__span-29-63"><a id="__codelineno-29-63" name="__codelineno-29-63"></a><span class="c1">#    para i de pp até pos-1 faça</span>
-</span><span id="__span-29-64"><a id="__codelineno-29-64" name="__codelineno-29-64"></a><span class="c1">#      direita := esquerda.cabeca::direita</span>
+</span><span id="__span-29-64"><a id="__codelineno-29-64" name="__codelineno-29-64"></a><span class="c1">#      direita := esquerda.cabeça::direita</span>
 </span><span id="__span-29-65"><a id="__codelineno-29-65" name="__codelineno-29-65"></a><span class="c1">#      esquerda := esquerda.cauda</span>
 </span><span id="__span-29-66"><a id="__codelineno-29-66" name="__codelineno-29-66"></a><span class="c1">#    fim</span>
 </span><span id="__span-29-67"><a id="__codelineno-29-67" name="__codelineno-29-67"></a><span class="c1">#    pos := pp</span>
@@ -5841,13 +5841,13 @@
 </span><span id="__span-52-4"><a id="__codelineno-52-4" name="__codelineno-52-4"></a><span class="n">organizar</span><span class="p">(</span><span class="n">entrada</span><span class="p">,</span> <span class="n">pilha</span><span class="p">:</span> <span class="kt">Lista</span><span class="p">[</span><span class="kt">Inteiro</span><span class="p">],</span> <span class="n">t_entrada</span><span class="p">,</span> <span class="n">t_pilha</span><span class="p">,</span> <span class="n">proximo</span><span class="p">:</span> <span class="kt">Inteiro</span><span class="p">):</span> <span class="kt">Lógico</span> <span class="o">=</span>
 </span><span id="__span-52-5"><a id="__codelineno-52-5" name="__codelineno-52-5"></a>  <span class="k">se</span> <span class="n">t_entrada</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">e</span> <span class="n">t_pilha</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">então</span>
 </span><span id="__span-52-6"><a id="__codelineno-52-6" name="__codelineno-52-6"></a>    <span class="kc">verdadeiro</span>
-</span><span id="__span-52-7"><a id="__codelineno-52-7" name="__codelineno-52-7"></a>  <span class="k">senãose</span> <span class="n">t_pilha</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">e</span> <span class="n">pilha</span><span class="o">.</span><span class="nf">cabeca</span> <span class="o">==</span> <span class="n">proximo</span> <span class="k">então</span>
+</span><span id="__span-52-7"><a id="__codelineno-52-7" name="__codelineno-52-7"></a>  <span class="k">senãose</span> <span class="n">t_pilha</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">e</span> <span class="n">pilha</span><span class="o">.</span><span class="nf">cabeça</span> <span class="o">==</span> <span class="n">proximo</span> <span class="k">então</span>
 </span><span id="__span-52-8"><a id="__codelineno-52-8" name="__codelineno-52-8"></a>    <span class="n">organizar</span><span class="p">(</span><span class="n">entrada</span><span class="p">,</span> <span class="n">pilha</span><span class="o">.</span><span class="nf">cauda</span><span class="p">,</span> <span class="n">t_entrada</span><span class="p">,</span> <span class="n">t_pilha</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">proximo</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
 </span><span id="__span-52-9"><a id="__codelineno-52-9" name="__codelineno-52-9"></a>  <span class="k">senãose</span> <span class="n">t_entrada</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">então</span>
-</span><span id="__span-52-10"><a id="__codelineno-52-10" name="__codelineno-52-10"></a>    <span class="k">se</span> <span class="n">entrada</span><span class="o">.</span><span class="nf">cabeca</span> <span class="o">==</span> <span class="n">proximo</span> <span class="k">então</span>
+</span><span id="__span-52-10"><a id="__codelineno-52-10" name="__codelineno-52-10"></a>    <span class="k">se</span> <span class="n">entrada</span><span class="o">.</span><span class="nf">cabeça</span> <span class="o">==</span> <span class="n">proximo</span> <span class="k">então</span>
 </span><span id="__span-52-11"><a id="__codelineno-52-11" name="__codelineno-52-11"></a>      <span class="n">organizar</span><span class="p">(</span><span class="n">entrada</span><span class="o">.</span><span class="nf">cauda</span><span class="p">,</span> <span class="n">pilha</span><span class="p">,</span> <span class="n">t_entrada</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">t_pilha</span><span class="p">,</span> <span class="n">proximo</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
 </span><span id="__span-52-12"><a id="__codelineno-52-12" name="__codelineno-52-12"></a>    <span class="k">senão</span>
-</span><span id="__span-52-13"><a id="__codelineno-52-13" name="__codelineno-52-13"></a>      <span class="n">organizar</span><span class="p">(</span><span class="n">entrada</span><span class="o">.</span><span class="nf">cauda</span><span class="p">,</span> <span class="n">entrada</span><span class="o">.</span><span class="nf">cabeca</span><span class="o">::</span><span class="n">pilha</span><span class="p">,</span> <span class="n">t_entrada</span> <span class="mi">-1</span><span class="p">,</span> <span class="n">t_pilha</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">proximo</span><span class="p">)</span>
+</span><span id="__span-52-13"><a id="__codelineno-52-13" name="__codelineno-52-13"></a>      <span class="n">organizar</span><span class="p">(</span><span class="n">entrada</span><span class="o">.</span><span class="nf">cauda</span><span class="p">,</span> <span class="n">entrada</span><span class="o">.</span><span class="nf">cabeça</span><span class="o">::</span><span class="n">pilha</span><span class="p">,</span> <span class="n">t_entrada</span> <span class="mi">-1</span><span class="p">,</span> <span class="n">t_pilha</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">proximo</span><span class="p">)</span>
 </span><span id="__span-52-14"><a id="__codelineno-52-14" name="__codelineno-52-14"></a>    <span class="k">fim</span>
 </span><span id="__span-52-15"><a id="__codelineno-52-15" name="__codelineno-52-15"></a>  <span class="k">senão</span>
 </span><span id="__span-52-16"><a id="__codelineno-52-16" name="__codelineno-52-16"></a>    <span class="kc">falso</span>
@@ -5855,7 +5855,7 @@
 </span><span id="__span-52-18"><a id="__codelineno-52-18" name="__codelineno-52-18"></a>
 </span><span id="__span-52-19"><a id="__codelineno-52-19" name="__codelineno-52-19"></a><span class="k">enquanto</span> <span class="nf">leia_inteiro</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">faça</span>
 </span><span id="__span-52-20"><a id="__codelineno-52-20" name="__codelineno-52-20"></a>  <span class="k">var</span> <span class="n">s</span> <span class="o">:=</span> <span class="nf">leia_inteiros</span><span class="p">(</span><span class="s2">" "</span><span class="p">)</span>
-</span><span id="__span-52-21"><a id="__codelineno-52-21" name="__codelineno-52-21"></a>  <span class="k">enquanto</span> <span class="n">s</span><span class="o">.</span><span class="nf">cabeca</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">faça</span>
+</span><span id="__span-52-21"><a id="__codelineno-52-21" name="__codelineno-52-21"></a>  <span class="k">enquanto</span> <span class="n">s</span><span class="o">.</span><span class="nf">cabeça</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">faça</span>
 </span><span id="__span-52-22"><a id="__codelineno-52-22" name="__codelineno-52-22"></a>    <span class="k">se</span> <span class="n">reorganizar</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="k">então</span>
 </span><span id="__span-52-23"><a id="__codelineno-52-23" name="__codelineno-52-23"></a>      <span class="nb">escreva</span> <span class="s2">"Yes"</span>
 </span><span id="__span-52-24"><a id="__codelineno-52-24" name="__codelineno-52-24"></a>    <span class="k">senão</span>
@@ -5895,23 +5895,23 @@
 <span class="normal"><a href="#__codelineno-53-24">24</a></span>
 <span class="normal"><a href="#__codelineno-53-25">25</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-53-1"><a id="__codelineno-53-1" name="__codelineno-53-1"></a><span class="k">var</span> <span class="n">n</span><span class="o">:=</span> <span class="nf">leia_inteiro</span>
 </span><span id="__span-53-2"><a id="__codelineno-53-2" name="__codelineno-53-2"></a>
-</span><span id="__span-53-3"><a id="__codelineno-53-3" name="__codelineno-53-3"></a><span class="k">enquanto</span> <span class="n">n</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">faca</span>
+</span><span id="__span-53-3"><a id="__codelineno-53-3" name="__codelineno-53-3"></a><span class="k">enquanto</span> <span class="n">n</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">faça</span>
 </span><span id="__span-53-4"><a id="__codelineno-53-4" name="__codelineno-53-4"></a>  <span class="n">o</span><span class="p">,</span> <span class="n">t</span> <span class="o">=</span> <span class="nf">leia_textos</span><span class="p">(</span><span class="s2">" "</span><span class="p">)</span>
 </span><span id="__span-53-5"><a id="__codelineno-53-5" name="__codelineno-53-5"></a>
 </span><span id="__span-53-6"><a id="__codelineno-53-6" name="__codelineno-53-6"></a>  <span class="k">var</span> <span class="n">trem</span><span class="p">,</span> <span class="n">resultado</span><span class="p">:</span> <span class="kt">Lista</span><span class="p">[</span><span class="kt">Texto</span><span class="p">]</span> <span class="o">:=</span> <span class="p">[]</span>
 </span><span id="__span-53-7"><a id="__codelineno-53-7" name="__codelineno-53-7"></a>  <span class="k">var</span> <span class="n">j</span> <span class="o">:=</span> <span class="mi">1</span>
 </span><span id="__span-53-8"><a id="__codelineno-53-8" name="__codelineno-53-8"></a>
-</span><span id="__span-53-9"><a id="__codelineno-53-9" name="__codelineno-53-9"></a>  <span class="k">para</span> <span class="n">vagao</span> <span class="k">em</span> <span class="n">o</span> <span class="k">faca</span>
+</span><span id="__span-53-9"><a id="__codelineno-53-9" name="__codelineno-53-9"></a>  <span class="k">para</span> <span class="n">vagao</span> <span class="k">em</span> <span class="n">o</span> <span class="k">faça</span>
 </span><span id="__span-53-10"><a id="__codelineno-53-10" name="__codelineno-53-10"></a>    <span class="n">trem</span> <span class="o">:=</span> <span class="n">vagao</span><span class="o">::</span><span class="n">trem</span>
 </span><span id="__span-53-11"><a id="__codelineno-53-11" name="__codelineno-53-11"></a>    <span class="n">resultado</span> <span class="o">:=</span> <span class="s2">"I"</span><span class="o">::</span><span class="n">resultado</span>
-</span><span id="__span-53-12"><a id="__codelineno-53-12" name="__codelineno-53-12"></a>    <span class="k">enquanto</span> <span class="n">trem</span><span class="o">.</span><span class="nf">tamanho</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">e</span> <span class="n">trem</span><span class="o">.</span><span class="nf">cabeça</span> <span class="o">==</span> <span class="n">t</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="k">faca</span>
+</span><span id="__span-53-12"><a id="__codelineno-53-12" name="__codelineno-53-12"></a>    <span class="k">enquanto</span> <span class="n">trem</span><span class="o">.</span><span class="nf">tamanho</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">e</span> <span class="n">trem</span><span class="o">.</span><span class="nf">cabeça</span> <span class="o">==</span> <span class="n">t</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="k">faça</span>
 </span><span id="__span-53-13"><a id="__codelineno-53-13" name="__codelineno-53-13"></a>      <span class="n">trem</span> <span class="o">:=</span> <span class="n">trem</span><span class="o">.</span><span class="nf">cauda</span>
 </span><span id="__span-53-14"><a id="__codelineno-53-14" name="__codelineno-53-14"></a>      <span class="n">resultado</span> <span class="o">:=</span> <span class="s2">"R"</span><span class="o">::</span><span class="n">resultado</span>
 </span><span id="__span-53-15"><a id="__codelineno-53-15" name="__codelineno-53-15"></a>      <span class="n">j</span> <span class="o">:=</span> <span class="n">j</span> <span class="o">+</span> <span class="mi">1</span>
 </span><span id="__span-53-16"><a id="__codelineno-53-16" name="__codelineno-53-16"></a>    <span class="k">fim</span>
 </span><span id="__span-53-17"><a id="__codelineno-53-17" name="__codelineno-53-17"></a>  <span class="k">fim</span>
 </span><span id="__span-53-18"><a id="__codelineno-53-18" name="__codelineno-53-18"></a>
-</span><span id="__span-53-19"><a id="__codelineno-53-19" name="__codelineno-53-19"></a>  <span class="k">se</span> <span class="n">trem</span><span class="o">.</span><span class="nf">tamanho</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">entao</span>
+</span><span id="__span-53-19"><a id="__codelineno-53-19" name="__codelineno-53-19"></a>  <span class="k">se</span> <span class="n">trem</span><span class="o">.</span><span class="nf">tamanho</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">então</span>
 </span><span id="__span-53-20"><a id="__codelineno-53-20" name="__codelineno-53-20"></a>    <span class="n">resultado</span> <span class="o">:=</span> <span class="s2">" Impossible"</span><span class="o">::</span><span class="n">resultado</span> 
 </span><span id="__span-53-21"><a id="__codelineno-53-21" name="__codelineno-53-21"></a>  <span class="k">fim</span>
 </span><span id="__span-53-22"><a id="__codelineno-53-22" name="__codelineno-53-22"></a>
@@ -5997,34 +5997,22 @@
 <span class="normal"><a href="#__codelineno-58-13">13</a></span>
 <span class="normal"><a href="#__codelineno-58-14">14</a></span>
 <span class="normal"><a href="#__codelineno-58-15">15</a></span>
-<span class="normal"><a href="#__codelineno-58-16">16</a></span>
-<span class="normal"><a href="#__codelineno-58-17">17</a></span>
-<span class="normal"><a href="#__codelineno-58-18">18</a></span>
-<span class="normal"><a href="#__codelineno-58-19">19</a></span>
-<span class="normal"><a href="#__codelineno-58-20">20</a></span>
-<span class="normal"><a href="#__codelineno-58-21">21</a></span>
-<span class="normal"><a href="#__codelineno-58-22">22</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-58-1"><a id="__codelineno-58-1" name="__codelineno-58-1"></a><span class="k">var</span> <span class="n">s</span><span class="o">:=</span> <span class="nf">leia_texto</span>
+<span class="normal"><a href="#__codelineno-58-16">16</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-58-1"><a id="__codelineno-58-1" name="__codelineno-58-1"></a><span class="k">var</span> <span class="n">entrada</span> <span class="o">:=</span> <span class="nf">leia_texto</span>
 </span><span id="__span-58-2"><a id="__codelineno-58-2" name="__codelineno-58-2"></a><span class="k">enquanto</span> <span class="ow">não</span> <span class="n">eof</span> <span class="k">faça</span>
-</span><span id="__span-58-3"><a id="__codelineno-58-3" name="__codelineno-58-3"></a>  <span class="n">s</span> <span class="o">:=</span> <span class="n">s</span><span class="o">.</span><span class="nf">selecione</span><span class="p">(</span><span class="n">c</span> <span class="o">=&gt;</span> <span class="n">c</span><span class="o">==</span><span class="sc">'('</span> <span class="ow">ou</span> <span class="n">c</span><span class="o">==</span><span class="sc">')'</span><span class="p">)</span>
-</span><span id="__span-58-4"><a id="__codelineno-58-4" name="__codelineno-58-4"></a>  <span class="k">var</span> <span class="n">a</span> <span class="o">:=</span> <span class="mi">0</span>
-</span><span id="__span-58-5"><a id="__codelineno-58-5" name="__codelineno-58-5"></a>  <span class="k">var</span> <span class="n">correto</span> <span class="o">:=</span> <span class="kc">verdadeiro</span>
-</span><span id="__span-58-6"><a id="__codelineno-58-6" name="__codelineno-58-6"></a>  <span class="k">para</span> <span class="n">i</span> <span class="k">de</span> <span class="mi">1</span> <span class="k">até</span> <span class="n">s</span><span class="o">.</span><span class="nf">tamanho</span> <span class="k">faça</span>
-</span><span id="__span-58-7"><a id="__codelineno-58-7" name="__codelineno-58-7"></a>    <span class="k">se</span> <span class="n">s</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">==</span> <span class="sc">'('</span> <span class="k">então</span>
-</span><span id="__span-58-8"><a id="__codelineno-58-8" name="__codelineno-58-8"></a>      <span class="n">a</span> <span class="o">:=</span> <span class="n">a</span> <span class="o">+</span> <span class="mi">1</span>
-</span><span id="__span-58-9"><a id="__codelineno-58-9" name="__codelineno-58-9"></a>    <span class="k">senão</span>
-</span><span id="__span-58-10"><a id="__codelineno-58-10" name="__codelineno-58-10"></a>      <span class="n">a</span> <span class="o">:=</span> <span class="n">a</span> <span class="o">-</span> <span class="mi">1</span>
-</span><span id="__span-58-11"><a id="__codelineno-58-11" name="__codelineno-58-11"></a>    <span class="k">fim</span>
-</span><span id="__span-58-12"><a id="__codelineno-58-12" name="__codelineno-58-12"></a>    <span class="k">se</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="k">então</span>
-</span><span id="__span-58-13"><a id="__codelineno-58-13" name="__codelineno-58-13"></a>      <span class="n">correto</span> <span class="o">:=</span> <span class="kc">falso</span>
-</span><span id="__span-58-14"><a id="__codelineno-58-14" name="__codelineno-58-14"></a>    <span class="k">fim</span>
-</span><span id="__span-58-15"><a id="__codelineno-58-15" name="__codelineno-58-15"></a>  <span class="k">fim</span>
-</span><span id="__span-58-16"><a id="__codelineno-58-16" name="__codelineno-58-16"></a>  <span class="k">se</span> <span class="n">correto</span> <span class="ow">e</span> <span class="n">a</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">então</span>
-</span><span id="__span-58-17"><a id="__codelineno-58-17" name="__codelineno-58-17"></a>    <span class="nb">escreva</span> <span class="s2">"correct"</span>
-</span><span id="__span-58-18"><a id="__codelineno-58-18" name="__codelineno-58-18"></a>  <span class="k">senão</span>
-</span><span id="__span-58-19"><a id="__codelineno-58-19" name="__codelineno-58-19"></a>    <span class="nb">escreva</span> <span class="s2">"incorrect"</span>
-</span><span id="__span-58-20"><a id="__codelineno-58-20" name="__codelineno-58-20"></a>  <span class="k">fim</span>
-</span><span id="__span-58-21"><a id="__codelineno-58-21" name="__codelineno-58-21"></a>  <span class="n">s</span><span class="o">:=</span> <span class="nf">leia_texto</span>
-</span><span id="__span-58-22"><a id="__codelineno-58-22" name="__codelineno-58-22"></a><span class="k">fim</span>
+</span><span id="__span-58-3"><a id="__codelineno-58-3" name="__codelineno-58-3"></a>  <span class="k">var</span> <span class="n">aberto</span> <span class="o">:=</span> <span class="mi">0</span>
+</span><span id="__span-58-4"><a id="__codelineno-58-4" name="__codelineno-58-4"></a>  <span class="k">var</span> <span class="n">correto</span> <span class="o">:=</span> <span class="kc">verdadeiro</span>
+</span><span id="__span-58-5"><a id="__codelineno-58-5" name="__codelineno-58-5"></a>  <span class="k">para</span> <span class="n">c</span> <span class="k">em</span> <span class="n">entrada</span><span class="o">.</span><span class="nf">selecione</span><span class="p">(</span><span class="n">x</span> <span class="o">=&gt;</span> <span class="n">x</span> <span class="o">==</span> <span class="sc">')'</span> <span class="ow">ou</span> <span class="n">x</span> <span class="o">==</span> <span class="sc">'('</span><span class="p">)</span> <span class="k">faça</span>
+</span><span id="__span-58-6"><a id="__codelineno-58-6" name="__codelineno-58-6"></a>    <span class="k">se</span> <span class="n">c</span> <span class="o">==</span> <span class="sc">'('</span>
+</span><span id="__span-58-7"><a id="__codelineno-58-7" name="__codelineno-58-7"></a>      <span class="k">então</span> <span class="n">aberto</span> <span class="o">:=</span> <span class="n">aberto</span> <span class="o">+</span> <span class="mi">1</span>
+</span><span id="__span-58-8"><a id="__codelineno-58-8" name="__codelineno-58-8"></a>      <span class="k">senão</span> <span class="n">aberto</span> <span class="o">:=</span> <span class="n">aberto</span> <span class="o">-</span> <span class="mi">1</span>  <span class="n">correto</span> <span class="o">:=</span> <span class="n">correto</span> <span class="ow">e</span> <span class="n">aberto</span> <span class="o">&gt;=</span> <span class="mi">0</span>
+</span><span id="__span-58-9"><a id="__codelineno-58-9" name="__codelineno-58-9"></a>    <span class="k">fim</span>
+</span><span id="__span-58-10"><a id="__codelineno-58-10" name="__codelineno-58-10"></a>  <span class="k">fim</span>
+</span><span id="__span-58-11"><a id="__codelineno-58-11" name="__codelineno-58-11"></a>  <span class="k">se</span> <span class="n">correto</span> <span class="ow">e</span> <span class="n">aberto</span> <span class="o">==</span> <span class="mi">0</span>
+</span><span id="__span-58-12"><a id="__codelineno-58-12" name="__codelineno-58-12"></a>    <span class="k">então</span> <span class="nb">escreva</span> <span class="s2">"correct"</span>
+</span><span id="__span-58-13"><a id="__codelineno-58-13" name="__codelineno-58-13"></a>    <span class="k">senão</span> <span class="nb">escreva</span> <span class="s2">"incorrect"</span>
+</span><span id="__span-58-14"><a id="__codelineno-58-14" name="__codelineno-58-14"></a>  <span class="k">fim</span>
+</span><span id="__span-58-15"><a id="__codelineno-58-15" name="__codelineno-58-15"></a>  <span class="n">entrada</span> <span class="o">:=</span> <span class="nf">leia_texto</span>
+</span><span id="__span-58-16"><a id="__codelineno-58-16" name="__codelineno-58-16"></a><span class="k">fim</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="1069-diamantes-e-areia">1069 - Diamantes e Areia</h2>
 <p>Descrição do Problema: <a href="https://resources.beecrowd.com/repository/UOJ_1069.html">1069 - Diamantes e Areia</a></p>
