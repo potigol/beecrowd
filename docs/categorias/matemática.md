@@ -1,4 +1,4 @@
-# Matemática (111 / 279)
+# Matemática (112 / 279)
 
 ## Problemas resolvidos
 
@@ -113,6 +113,7 @@
 - [x] [3308](https://resources.beecrowd.com/repository/UOJ_3308.html) - [Elevador](https://potigol.github.io/beecrowd/problemas/3300/#3308-elevador)
 - [x] [3312](https://resources.beecrowd.com/repository/UOJ_3312.html) - [Imberbe Matemático](https://potigol.github.io/beecrowd/problemas/3300/#3312-imberbe-matematico)
 - [x] [3339](https://resources.beecrowd.com/repository/UOJ_3339.html) - [Carina](https://potigol.github.io/beecrowd/problemas/3300/#3339-carina)
+- [x] [3512](https://judge.beecrowd.com/pt/problems/fullscreen/3512) - [Ano perfeito](https://potigol.github.io/beecrowd/problemas/3500/#3512-ano-perfeito)
 
 ## Problemas não resolvidos
 
@@ -279,7 +280,6 @@
 - [ ] [3345](https://resources.beecrowd.com/repository/UOJ_3345.html) - O Passatempo de Ferdinacci
 - [ ] [3354](https://resources.beecrowd.com/repository/UOJ_3354.html) - Joãozinho Vem Para o Sul
 - [ ] [3502](https://judge.beecrowd.com/pt/problems/fullscreen/3502) - Montagem de looks
-- [ ] [3512](https://judge.beecrowd.com/pt/problems/fullscreen/3512) - Ano perfeito
 - [ ] [3516](https://judge.beecrowd.com/pt/problems/fullscreen/3516) - Jogo da Multiplicação
 - [ ] [3517](https://judge.beecrowd.com/pt/problems/fullscreen/3517) - Divisores
 - [ ] [3519](https://judge.beecrowd.com/pt/problems/fullscreen/3519) - O Código de Whis

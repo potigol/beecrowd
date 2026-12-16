@@ -1,52 +1,52 @@
 # Problemas 2700 (49/100)
 
-- [ ] [2700](https://resources.beecrowd.com/repository/UOJ_2700.html) - Angariando Fundos *Estruturas e Bibliotecas*
-- [ ] [2701](https://resources.beecrowd.com/repository/UOJ_2701.html) - Portas da Incerteza *Ad-Hoc*
+- [ ] [2700](https://resources.beecrowd.com/repository/UOJ_2700.html) - Angariando Fundos · *Estruturas e Bibliotecas*
+- [ ] [2701](https://resources.beecrowd.com/repository/UOJ_2701.html) - Portas da Incerteza · *Ad-Hoc*
 - [x] [2702](https://resources.beecrowd.com/repository/UOJ_2702.html) - [Escolha Difícil](https://potigol.github.io/beecrowd/problemas/2700/#2702-escolha-dificil) *Iniciante*
-- [ ] [2703](https://resources.beecrowd.com/repository/UOJ_2703.html) - Estradas Imperiais *Grafos*
-- [ ] [2704](https://resources.beecrowd.com/repository/UOJ_2704.html) - Sapo Saltador *Ad-Hoc*
-- [ ] [2705](https://resources.beecrowd.com/repository/UOJ_2705.html) - Mantenha Coberto *Ad-Hoc*
-- [ ] [2706](https://resources.beecrowd.com/repository/UOJ_2706.html) - Linearville *Grafos*
+- [ ] [2703](https://resources.beecrowd.com/repository/UOJ_2703.html) - Estradas Imperiais · *Grafos*
+- [ ] [2704](https://resources.beecrowd.com/repository/UOJ_2704.html) - Sapo Saltador · *Ad-Hoc*
+- [ ] [2705](https://resources.beecrowd.com/repository/UOJ_2705.html) - Mantenha Coberto · *Ad-Hoc*
+- [ ] [2706](https://resources.beecrowd.com/repository/UOJ_2706.html) - Linearville · *Grafos*
 - [ ] [2707](https://resources.beecrowd.com/repository/UOJ_2707.html) - Marblecoin
 - [x] [2708](https://resources.beecrowd.com/repository/UOJ_2708.html) - [Turistas no Parque Huacachina](https://potigol.github.io/beecrowd/problemas/2700/#2708-turistas-no-parque-huacachina) *Iniciante*
 - [x] [2709](https://resources.beecrowd.com/repository/UOJ_2709.html) - [As Moedas de Robbie](https://potigol.github.io/beecrowd/problemas/2700/#2709-as-moedas-de-robbie) *Iniciante*
-- [ ] [2710](https://resources.beecrowd.com/repository/UOJ_2710.html) - Jogo da Matriz *Ad-Hoc*
-- [ ] [2711](https://resources.beecrowd.com/repository/UOJ_2711.html) - Destravando o Celular *Matemática*
+- [ ] [2710](https://resources.beecrowd.com/repository/UOJ_2710.html) - Jogo da Matriz · *Ad-Hoc*
+- [ ] [2711](https://resources.beecrowd.com/repository/UOJ_2711.html) - Destravando o Celular · *Matemática*
 - [x] [2712](https://resources.beecrowd.com/repository/UOJ_2712.html) - [Rodízio Veicular](https://potigol.github.io/beecrowd/problemas/2700/#2712-rodizio-veicular) *Iniciante*
-- [ ] [2713](https://resources.beecrowd.com/repository/UOJ_2713.html) - O Mago é Implacável! *Paradigmas*
+- [ ] [2713](https://resources.beecrowd.com/repository/UOJ_2713.html) - O Mago é Implacável! · *Paradigmas*
 - [x] [2714](https://resources.beecrowd.com/repository/UOJ_2714.html) - [Minha Senha Provisória](https://potigol.github.io/beecrowd/problemas/2700/#2714-minha-senha-provisoria) *Strings*
 - [x] [2715](https://resources.beecrowd.com/repository/UOJ_2715.html) - [Dividindo os Trabalhos I](https://potigol.github.io/beecrowd/problemas/2700/#2715-dividindo-os-trabalhos-i) *Iniciante*
-- [ ] [2716](https://resources.beecrowd.com/repository/UOJ_2716.html) - Dividindo os Trabalhos II *Paradigmas*
+- [ ] [2716](https://resources.beecrowd.com/repository/UOJ_2716.html) - Dividindo os Trabalhos II · *Paradigmas*
 - [x] [2717](https://resources.beecrowd.com/repository/UOJ_2717.html) - [Tempo do Duende](https://potigol.github.io/beecrowd/problemas/2700/#2717-tempo-do-duende) *Iniciante*
 - [x] [2718](https://resources.beecrowd.com/repository/UOJ_2718.html) - [Luzes de Natal](https://potigol.github.io/beecrowd/problemas/2700/#2718-luzes-de-natal) *Iniciante*
-- [ ] [2719](https://resources.beecrowd.com/repository/UOJ_2719.html) - Quantas Viagens Fará o Noel? *Ad-Hoc*
-- [ ] [2720](https://resources.beecrowd.com/repository/UOJ_2720.html) - Presentes Grandes *Estruturas e Bibliotecas*
+- [ ] [2719](https://resources.beecrowd.com/repository/UOJ_2719.html) - Quantas Viagens Fará o Noel? · *Ad-Hoc*
+- [ ] [2720](https://resources.beecrowd.com/repository/UOJ_2720.html) - Presentes Grandes · *Estruturas e Bibliotecas*
 - [x] [2721](https://resources.beecrowd.com/repository/UOJ_2721.html) - [Indecisão das Renas](https://potigol.github.io/beecrowd/problemas/2700/#2721-indecisao-das-renas) *Iniciante*
 - [x] [2722](https://resources.beecrowd.com/repository/UOJ_2722.html) - [Pegadinha de Evergreen](https://potigol.github.io/beecrowd/problemas/2700/#2722-pegadinha-de-evergreen) *Strings*
-- [ ] [2723](https://resources.beecrowd.com/repository/UOJ_2723.html) - Equilibrando Presentes *Paradigmas*
+- [ ] [2723](https://resources.beecrowd.com/repository/UOJ_2723.html) - Equilibrando Presentes · *Paradigmas*
 - [x] [2724](https://resources.beecrowd.com/repository/UOJ_2724.html) - [Ajude Patatatitu](https://potigol.github.io/beecrowd/problemas/2700/#2724-ajude-patatatitu) *Strings*
-- [ ] [2725](https://resources.beecrowd.com/repository/UOJ_2725.html) - Vila Natalina *Grafos*
-- [ ] [2726](https://resources.beecrowd.com/repository/UOJ_2726.html) - Trenó Lotado *Matemática*
+- [ ] [2725](https://resources.beecrowd.com/repository/UOJ_2725.html) - Vila Natalina · *Grafos*
+- [ ] [2726](https://resources.beecrowd.com/repository/UOJ_2726.html) - Trenó Lotado · *Matemática*
 - [x] [2727](https://resources.beecrowd.com/repository/UOJ_2727.html) - [Código Secreto](https://potigol.github.io/beecrowd/problemas/2700/#2727-codigo-secreto) *Iniciante*
 - [x] [2728](https://resources.beecrowd.com/repository/UOJ_2728.html) - [Grace Hopper, a Vovó do Cobol](https://potigol.github.io/beecrowd/problemas/2700/#2728-grace-hopper-a-vovo-do-cobol) *Strings*
 - [x] [2729](https://resources.beecrowd.com/repository/UOJ_2729.html) - [Lista de Compras](https://potigol.github.io/beecrowd/problemas/2700/#2729-lista-de-compras) *Estruturas e Bibliotecas*
-- [ ] [2730](https://resources.beecrowd.com/repository/UOJ_2730.html) - Pares Pareados *Ad-Hoc*
-- [ ] [2731](https://resources.beecrowd.com/repository/UOJ_2731.html) - Programação de Viagem *Grafos*
-- [ ] [2732](https://resources.beecrowd.com/repository/UOJ_2732.html) - Reino De Alice *Grafos*
-- [ ] [2733](https://resources.beecrowd.com/repository/UOJ_2733.html) - O Armário da Leitora *Ad-Hoc*
-- [ ] [2734](https://resources.beecrowd.com/repository/UOJ_2734.html) - Trocando Presentes *Estruturas e Bibliotecas*
-- [ ] [2735](https://resources.beecrowd.com/repository/UOJ_2735.html) - O Presente de Nina *Matemática*
-- [ ] [2736](https://resources.beecrowd.com/repository/UOJ_2736.html) - Números de Avalon *Ad-Hoc*
-- [ ] [2737](https://resources.beecrowd.com/repository/UOJ_2737.html) - Advogados *SQL*
-- [ ] [2738](https://resources.beecrowd.com/repository/UOJ_2738.html) - Concurso *SQL*
-- [ ] [2739](https://resources.beecrowd.com/repository/UOJ_2739.html) - Dia de Pagamento *SQL*
-- [ ] [2740](https://resources.beecrowd.com/repository/UOJ_2740.html) - Liga *SQL*
-- [ ] [2741](https://resources.beecrowd.com/repository/UOJ_2741.html) - Notas dos Alunos *SQL*
-- [ ] [2742](https://resources.beecrowd.com/repository/UOJ_2742.html) - O Multiverso de Richard *SQL*
-- [ ] [2743](https://resources.beecrowd.com/repository/UOJ_2743.html) - Quantidade de Caracteres *SQL*
-- [ ] [2744](https://resources.beecrowd.com/repository/UOJ_2744.html) - Senhas *SQL*
-- [ ] [2745](https://resources.beecrowd.com/repository/UOJ_2745.html) - Taxas *SQL*
-- [ ] [2746](https://resources.beecrowd.com/repository/UOJ_2746.html) - Virus *SQL*
+- [ ] [2730](https://resources.beecrowd.com/repository/UOJ_2730.html) - Pares Pareados · *Ad-Hoc*
+- [ ] [2731](https://resources.beecrowd.com/repository/UOJ_2731.html) - Programação de Viagem · *Grafos*
+- [ ] [2732](https://resources.beecrowd.com/repository/UOJ_2732.html) - Reino De Alice · *Grafos*
+- [ ] [2733](https://resources.beecrowd.com/repository/UOJ_2733.html) - O Armário da Leitora · *Ad-Hoc*
+- [ ] [2734](https://resources.beecrowd.com/repository/UOJ_2734.html) - Trocando Presentes · *Estruturas e Bibliotecas*
+- [ ] [2735](https://resources.beecrowd.com/repository/UOJ_2735.html) - O Presente de Nina · *Matemática*
+- [ ] [2736](https://resources.beecrowd.com/repository/UOJ_2736.html) - Números de Avalon · *Ad-Hoc*
+- [ ] [2737](https://resources.beecrowd.com/repository/UOJ_2737.html) - Advogados · *SQL*
+- [ ] [2738](https://resources.beecrowd.com/repository/UOJ_2738.html) - Concurso · *SQL*
+- [ ] [2739](https://resources.beecrowd.com/repository/UOJ_2739.html) - Dia de Pagamento · *SQL*
+- [ ] [2740](https://resources.beecrowd.com/repository/UOJ_2740.html) - Liga · *SQL*
+- [ ] [2741](https://resources.beecrowd.com/repository/UOJ_2741.html) - Notas dos Alunos · *SQL*
+- [ ] [2742](https://resources.beecrowd.com/repository/UOJ_2742.html) - O Multiverso de Richard · *SQL*
+- [ ] [2743](https://resources.beecrowd.com/repository/UOJ_2743.html) - Quantidade de Caracteres · *SQL*
+- [ ] [2744](https://resources.beecrowd.com/repository/UOJ_2744.html) - Senhas · *SQL*
+- [ ] [2745](https://resources.beecrowd.com/repository/UOJ_2745.html) - Taxas · *SQL*
+- [ ] [2746](https://resources.beecrowd.com/repository/UOJ_2746.html) - Virus · *SQL*
 - [x] [2747](https://resources.beecrowd.com/repository/UOJ_2747.html) - [Saída 1](https://potigol.github.io/beecrowd/problemas/2700/#2747-saida-1) *Iniciante*
 - [x] [2748](https://resources.beecrowd.com/repository/UOJ_2748.html) - [Saída 2](https://potigol.github.io/beecrowd/problemas/2700/#2748-saida-2) *Iniciante*
 - [x] [2749](https://resources.beecrowd.com/repository/UOJ_2749.html) - [Saída 3](https://potigol.github.io/beecrowd/problemas/2700/#2749-saida-3) *Iniciante*
@@ -67,36 +67,36 @@
 - [x] [2764](https://resources.beecrowd.com/repository/UOJ_2764.html) - [Entrada e Saída de Data](https://potigol.github.io/beecrowd/problemas/2700/#2764-entrada-e-saida-de-data) *Iniciante*
 - [x] [2765](https://resources.beecrowd.com/repository/UOJ_2765.html) - [Entrada e Saída com Virgula](https://potigol.github.io/beecrowd/problemas/2700/#2765-entrada-e-saida-com-virgula) *Iniciante*
 - [x] [2766](https://resources.beecrowd.com/repository/UOJ_2766.html) - [Entrada e Saída Lendo e Pulando Nomes](https://potigol.github.io/beecrowd/problemas/2700/#2766-entrada-e-saida-lendo-e-pulando-nomes) *Iniciante*
-- [ ] [2767](https://resources.beecrowd.com/repository/UOJ_2767.html) - Festa *Matemática*
-- [ ] [2768](https://resources.beecrowd.com/repository/UOJ_2768.html) - Grafo do Dabriel *Grafos*
+- [ ] [2767](https://resources.beecrowd.com/repository/UOJ_2767.html) - Festa · *Matemática*
+- [ ] [2768](https://resources.beecrowd.com/repository/UOJ_2768.html) - Grafo do Dabriel · *Grafos*
 - [x] [2769](https://resources.beecrowd.com/repository/UOJ_2769.html) - [Linha de Montagem](https://potigol.github.io/beecrowd/problemas/2700/#2769-linha-de-montagem) *Paradigmas*
 - [x] [2770](https://resources.beecrowd.com/repository/UOJ_2770.html) - [Tamanho da Placa](https://potigol.github.io/beecrowd/problemas/2700/#2770-tamanho-da-placa) *Iniciante*
-- [ ] [2771](https://resources.beecrowd.com/repository/UOJ_2771.html) - Média *Ad-Hoc*
-- [ ] [2772](https://resources.beecrowd.com/repository/UOJ_2772.html) - Plantação *Ad-Hoc*
+- [ ] [2771](https://resources.beecrowd.com/repository/UOJ_2771.html) - Média · *Ad-Hoc*
+- [ ] [2772](https://resources.beecrowd.com/repository/UOJ_2772.html) - Plantação · *Ad-Hoc*
 - [x] [2773](https://resources.beecrowd.com/repository/UOJ_2773.html) - [Menor Caminho](https://potigol.github.io/beecrowd/problemas/2700/#2773-menor-caminho) *Geometria Computacional*
 - [x] [2774](https://resources.beecrowd.com/repository/UOJ_2774.html) - [Precisão do Sensor](https://potigol.github.io/beecrowd/problemas/2700/#2774-precisao-do-sensor) *Iniciante*
 - [x] [2775](https://resources.beecrowd.com/repository/UOJ_2775.html) - [Preparando a Produção](https://potigol.github.io/beecrowd/problemas/2700/#2775-preparando-a-producao) *Iniciante*
-- [ ] [2776](https://resources.beecrowd.com/repository/UOJ_2776.html) - Promoções *Ad-Hoc*
+- [ ] [2776](https://resources.beecrowd.com/repository/UOJ_2776.html) - Promoções · *Ad-Hoc*
 - [x] [2777](https://resources.beecrowd.com/repository/UOJ_2777.html) - [Subsets do Dabriel](https://potigol.github.io/beecrowd/problemas/2700/#2777-subsets-do-dabriel) *Matemática*
-- [ ] [2778](https://resources.beecrowd.com/repository/UOJ_2778.html) - Matriz do Dabriel *Paradigmas*
+- [ ] [2778](https://resources.beecrowd.com/repository/UOJ_2778.html) - Matriz do Dabriel · *Paradigmas*
 - [x] [2779](https://resources.beecrowd.com/repository/UOJ_2779.html) - [Álbum da Copa](https://potigol.github.io/beecrowd/problemas/2700/#2779-album-da-copa) *Iniciante* :material-alpha-j-circle-outline:
 - [x] [2780](https://resources.beecrowd.com/repository/UOJ_2780.html) - [Basquete de Robôs](https://potigol.github.io/beecrowd/problemas/2700/#2780-basquete-de-robos) *Iniciante* :material-alpha-j-circle-outline:
-- [ ] [2781](https://resources.beecrowd.com/repository/UOJ_2781.html) - Câmara de Compensação *Grafos* :material-numeric-2-circle-outline:
+- [ ] [2781](https://resources.beecrowd.com/repository/UOJ_2781.html) - Câmara de Compensação · *Grafos* :material-numeric-2-circle-outline:
 - [x] [2782](https://resources.beecrowd.com/repository/UOJ_2782.html) - [Escadinha](https://potigol.github.io/beecrowd/problemas/2700/#2782-escadinha) *Iniciante* :material-numeric-1-circle-outline:
 - [x] [2783](https://resources.beecrowd.com/repository/UOJ_2783.html) - [Figurinhas da Copa](https://potigol.github.io/beecrowd/problemas/2700/#2783-figurinhas-da-copa) *Iniciante* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
-- [ ] [2784](https://resources.beecrowd.com/repository/UOJ_2784.html) - Ilhas *Grafos* :material-alpha-s-circle-outline:
+- [ ] [2784](https://resources.beecrowd.com/repository/UOJ_2784.html) - Ilhas · *Grafos* :material-alpha-s-circle-outline:
 - [x] [2785](https://resources.beecrowd.com/repository/UOJ_2785.html) - [Pirâmide](https://potigol.github.io/beecrowd/problemas/2700/#2785-piramide) *Iniciante* :material-numeric-1-circle-outline:
 - [x] [2786](https://resources.beecrowd.com/repository/UOJ_2786.html) - [Piso da Escola](https://potigol.github.io/beecrowd/problemas/2700/#2786-piso-da-escola) *Iniciante* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
 - [x] [2787](https://resources.beecrowd.com/repository/UOJ_2787.html) - [Xadrez](https://potigol.github.io/beecrowd/problemas/2700/#2787-xadrez) *Iniciante* :material-numeric-1-circle-outline:
-- [ ] [2788](https://resources.beecrowd.com/repository/UOJ_2788.html) - Aula *Ad-Hoc*
-- [ ] [2789](https://resources.beecrowd.com/repository/UOJ_2789.html) - Crise Hídrica *Ad-Hoc*
+- [ ] [2788](https://resources.beecrowd.com/repository/UOJ_2788.html) - Aula · *Ad-Hoc*
+- [ ] [2789](https://resources.beecrowd.com/repository/UOJ_2789.html) - Crise Hídrica · *Ad-Hoc*
 - [x] [2790](https://resources.beecrowd.com/repository/UOJ_2790.html) - [Dados](https://potigol.github.io/beecrowd/problemas/2700/#2790-dados) *Ad-Hoc*
 - [x] [2791](https://resources.beecrowd.com/repository/UOJ_2791.html) - [Feijão](https://potigol.github.io/beecrowd/problemas/2700/#2791-feijao) *Iniciante*
-- [ ] [2792](https://resources.beecrowd.com/repository/UOJ_2792.html) - Golnaldinho *Estruturas e Bibliotecas*
-- [ ] [2793](https://resources.beecrowd.com/repository/UOJ_2793.html) - HM *Ad-Hoc*
-- [ ] [2794](https://resources.beecrowd.com/repository/UOJ_2794.html) - Montes Claros *Ad-Hoc*
-- [ ] [2795](https://resources.beecrowd.com/repository/UOJ_2795.html) - Palíndromo *Ad-Hoc*
-- [ ] [2796](https://resources.beecrowd.com/repository/UOJ_2796.html) - Planta da Casa *Ad-Hoc*
-- [ ] [2797](https://resources.beecrowd.com/repository/UOJ_2797.html) - Aplicando Prova *Ad-Hoc*
-- [ ] [2798](https://resources.beecrowd.com/repository/UOJ_2798.html) - Lero-Lero da Mineira *Ad-Hoc*
-- [ ] [2799](https://resources.beecrowd.com/repository/UOJ_2799.html) - Coral Nortista *Paradigmas*
+- [ ] [2792](https://resources.beecrowd.com/repository/UOJ_2792.html) - Golnaldinho · *Estruturas e Bibliotecas*
+- [ ] [2793](https://resources.beecrowd.com/repository/UOJ_2793.html) - HM · *Ad-Hoc*
+- [ ] [2794](https://resources.beecrowd.com/repository/UOJ_2794.html) - Montes Claros · *Ad-Hoc*
+- [ ] [2795](https://resources.beecrowd.com/repository/UOJ_2795.html) - Palíndromo · *Ad-Hoc*
+- [ ] [2796](https://resources.beecrowd.com/repository/UOJ_2796.html) - Planta da Casa · *Ad-Hoc*
+- [ ] [2797](https://resources.beecrowd.com/repository/UOJ_2797.html) - Aplicando Prova · *Ad-Hoc*
+- [ ] [2798](https://resources.beecrowd.com/repository/UOJ_2798.html) - Lero-Lero da Mineira · *Ad-Hoc*
+- [ ] [2799](https://resources.beecrowd.com/repository/UOJ_2799.html) - Coral Nortista · *Paradigmas*

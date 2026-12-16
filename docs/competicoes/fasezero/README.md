@@ -2,14 +2,15 @@
 
 ## Categorias
 
-[Iniciante](iniciante.md) ·
-[Ad-hoc](adhoc.md) ·
-[Strings](strings.md) ·
-[Estruturas e Bibliotecas](estruturasebibliotecas.md) ·
-[Matemática](matemática.md) ·
-[Paradigmas](paradigmas.md) ·
-[Grafos](grafos.md) ·
+[Iniciante](iniciante.md)
+[Ad-hoc](adhoc.md)
+[Strings](strings.md)
+[Estruturas e Bibliotecas](estruturasebibliotecas.md)
+[Matemática](matemática.md)
+[Paradigmas](paradigmas.md)
+[Grafos](grafos.md)
 [Geometria Computacional](geometriacomputacional.md)
+
 
 ## 2025
 
@@ -50,26 +51,26 @@
 - [x] [3454](https://resources.beecrowd.com/repository/UOJ_3454.html) - [Alice no País do Jogo da Velha](https://potigol.github.io/beecrowd/problemas/3400/#3454-alice-no-pais-do-jogo-da-velha) *Ad-Hoc*
 - [x] [3455](https://resources.beecrowd.com/repository/UOJ_3455.html) - [Banco Nacional de Questões](https://potigol.github.io/beecrowd/problemas/3400/#3455-banco-nacional-de-questoes) *Ad-Hoc*
 - [x] [3456](https://resources.beecrowd.com/repository/UOJ_3456.html) - [Divisibilidade por 7](https://potigol.github.io/beecrowd/problemas/3400/#3456-divisibilidade-por-7) *Ad-Hoc*
-- [ ] [3457](https://resources.beecrowd.com/repository/UOJ_3457.html) - Estimando Pedras no Pote *Ad-Hoc*
-- [ ] [3458](https://resources.beecrowd.com/repository/UOJ_3458.html) - Fabricação de Proteínas *Ad-Hoc*
-- [ ] [3459](https://resources.beecrowd.com/repository/UOJ_3459.html) - GoldMagikarp *Ad-Hoc*
-- [ ] [3460](https://resources.beecrowd.com/repository/UOJ_3460.html) - Hidratação na Ultramaratona *Ad-Hoc*
-- [ ] [3461](https://resources.beecrowd.com/repository/UOJ_3461.html) - Interferência em Luzes Hexagonais *Ad-Hoc*
-- [ ] [3462](https://resources.beecrowd.com/repository/UOJ_3462.html) - Jogando Discos de Hanói *Ad-Hoc*
-- [ ] [3463](https://resources.beecrowd.com/repository/UOJ_3463.html) - Kempner et al. e suas Potências *Ad-Hoc*
+- [ ] [3457](https://resources.beecrowd.com/repository/UOJ_3457.html) - Estimando Pedras no Pote · *Ad-Hoc*
+- [ ] [3458](https://resources.beecrowd.com/repository/UOJ_3458.html) - Fabricação de Proteínas · *Ad-Hoc*
+- [ ] [3459](https://resources.beecrowd.com/repository/UOJ_3459.html) - GoldMagikarp · *Ad-Hoc*
+- [ ] [3460](https://resources.beecrowd.com/repository/UOJ_3460.html) - Hidratação na Ultramaratona · *Ad-Hoc*
+- [ ] [3461](https://resources.beecrowd.com/repository/UOJ_3461.html) - Interferência em Luzes Hexagonais · *Ad-Hoc*
+- [ ] [3462](https://resources.beecrowd.com/repository/UOJ_3462.html) - Jogando Discos de Hanói · *Ad-Hoc*
+- [ ] [3463](https://resources.beecrowd.com/repository/UOJ_3463.html) - Kempner et al. e suas Potências · *Ad-Hoc*
 - [x] [3464](https://resources.beecrowd.com/repository/UOJ_3464.html) - [Latência na Rede](https://potigol.github.io/beecrowd/problemas/3400/#3464-latencia-na-rede) *Ad-Hoc*
 
 ## 2022
 
 - [x] [3412](https://resources.beecrowd.com/repository/UOJ_3412.html) - [Avaliações de Algoritmos](https://potigol.github.io/beecrowd/problemas/3400/#3412-avaliacoes-de-algoritmos) *Ad-Hoc*
-- [ ] [3413](https://resources.beecrowd.com/repository/UOJ_3413.html) - Baita Desafio Complexo *Ad-Hoc*
-- [ ] [3414](https://resources.beecrowd.com/repository/UOJ_3414.html) - Chimambu *Ad-Hoc*
-- [ ] [3415](https://resources.beecrowd.com/repository/UOJ_3415.html) - Ditados *Ad-Hoc*
+- [ ] [3413](https://resources.beecrowd.com/repository/UOJ_3413.html) - Baita Desafio Complexo · *Ad-Hoc*
+- [ ] [3414](https://resources.beecrowd.com/repository/UOJ_3414.html) - Chimambu · *Ad-Hoc*
+- [ ] [3415](https://resources.beecrowd.com/repository/UOJ_3415.html) - Ditados · *Ad-Hoc*
 - [x] [3416](https://resources.beecrowd.com/repository/UOJ_3416.html) - [Eu Quero Cafééé](https://potigol.github.io/beecrowd/problemas/3400/#3416-eu-quero-cafeee) *Ad-Hoc*
-- [ ] [3417](https://resources.beecrowd.com/repository/UOJ_3417.html) - Falcatrua *Ad-Hoc*
-- [ ] [3418](https://resources.beecrowd.com/repository/UOJ_3418.html) - La Chaleur *Ad-Hoc*
-- [ ] [3419](https://resources.beecrowd.com/repository/UOJ_3419.html) - Kimi Räikkönen *Ad-Hoc*
+- [ ] [3417](https://resources.beecrowd.com/repository/UOJ_3417.html) - Falcatrua · *Ad-Hoc*
+- [ ] [3418](https://resources.beecrowd.com/repository/UOJ_3418.html) - La Chaleur · *Ad-Hoc*
+- [ ] [3419](https://resources.beecrowd.com/repository/UOJ_3419.html) - Kimi Räikkönen · *Ad-Hoc*
 - [x] [3420](https://resources.beecrowd.com/repository/UOJ_3420.html) - [House of Cards](https://potigol.github.io/beecrowd/problemas/3400/#3420-house-of-cards) *Ad-Hoc*
-- [ ] [3421](https://resources.beecrowd.com/repository/UOJ_3421.html) - Infinita String de Dígitos *Ad-Hoc*
+- [ ] [3421](https://resources.beecrowd.com/repository/UOJ_3421.html) - Infinita String de Dígitos · *Ad-Hoc*
 - [x] [3422](https://resources.beecrowd.com/repository/UOJ_3422.html) - [José e a Súmula](https://potigol.github.io/beecrowd/problemas/3400/#3422-jose-e-a-sumula) *Ad-Hoc*
-- [ ] [3423](https://resources.beecrowd.com/repository/UOJ_3423.html) - Gostos Peculiares *Ad-Hoc*
+- [ ] [3423](https://resources.beecrowd.com/repository/UOJ_3423.html) - Gostos Peculiares · *Ad-Hoc*

@@ -1,4 +1,4 @@
-# Strings (15 / 20)
+# Strings (16 / 20)
 
 ## Problemas resolvidos
 
@@ -17,6 +17,7 @@
 - [x] [3159](https://resources.beecrowd.com/repository/UOJ_3159.html) - [Tijolão](https://potigol.github.io/beecrowd/problemas/3100/#3159-tijolao)
 - [x] [3311](https://resources.beecrowd.com/repository/UOJ_3311.html) - [Hudinho e o seu Trabalho](https://potigol.github.io/beecrowd/problemas/3300/#3311-hudinho-e-o-seu-trabalho)
 - [x] [3313](https://resources.beecrowd.com/repository/UOJ_3313.html) - [Jogo de Palavras](https://potigol.github.io/beecrowd/problemas/3300/#3313-jogo-de-palavras)
+- [x] [3508](https://judge.beecrowd.com/pt/problems/fullscreen/3508) - [Números binários](https://potigol.github.io/beecrowd/problemas/3500/#3508-numeros-binarios)
 
 ## Problemas não resolvidos
 
@@ -24,4 +25,3 @@
 - [ ] [2954](https://resources.beecrowd.com/repository/UOJ_2954.html) - O Jogo
 - [ ] [2960](https://resources.beecrowd.com/repository/UOJ_2960.html) - Era Uma Vez…
 - [ ] [3310](https://resources.beecrowd.com/repository/UOJ_3310.html) - Gravity Boy
-- [ ] [3508](https://judge.beecrowd.com/pt/problems/fullscreen/3508) - Números binários

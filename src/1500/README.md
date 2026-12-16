@@ -1,102 +1,102 @@
 # Problemas 1500 (35/100)
 
-- [ ] [1500](https://resources.beecrowd.com/repository/UOJ_1500.html) - Consultas Horríveis *Estruturas e Bibliotecas*
-- [ ] [1501](https://resources.beecrowd.com/repository/UOJ_1501.html) - Quantos Zeros e Quantos Dígitos? *Matemática*
-- [ ] [1502](https://resources.beecrowd.com/repository/UOJ_1502.html) - Travessia *Grafos*
-- [ ] [1503](https://resources.beecrowd.com/repository/UOJ_1503.html) - Maior Palíndromo Comum Você Deve Encontrar *Strings*
-- [ ] [1504](https://resources.beecrowd.com/repository/UOJ_1504.html) - Curo Railroad *Geometria Computacional*
-- [ ] [1505](https://resources.beecrowd.com/repository/UOJ_1505.html) - Curo Factories *Matemática*
-- [ ] [1506](https://resources.beecrowd.com/repository/UOJ_1506.html) - Rabito e Bones *Grafos*
+- [ ] [1500](https://resources.beecrowd.com/repository/UOJ_1500.html) - Consultas Horríveis · *Estruturas e Bibliotecas*
+- [ ] [1501](https://resources.beecrowd.com/repository/UOJ_1501.html) - Quantos Zeros e Quantos Dígitos? · *Matemática*
+- [ ] [1502](https://resources.beecrowd.com/repository/UOJ_1502.html) - Travessia · *Grafos*
+- [ ] [1503](https://resources.beecrowd.com/repository/UOJ_1503.html) - Maior Palíndromo Comum Você Deve Encontrar · *Strings*
+- [ ] [1504](https://resources.beecrowd.com/repository/UOJ_1504.html) - Curo Railroad · *Geometria Computacional*
+- [ ] [1505](https://resources.beecrowd.com/repository/UOJ_1505.html) - Curo Factories · *Matemática*
+- [ ] [1506](https://resources.beecrowd.com/repository/UOJ_1506.html) - Rabito e Bones · *Grafos*
 - [x] [1507](https://resources.beecrowd.com/repository/UOJ_1507.html) - [Subsequências](https://potigol.github.io/beecrowd/problemas/1500/#1507-subsequencias) *Estruturas e Bibliotecas*
-- [ ] [1508](https://resources.beecrowd.com/repository/UOJ_1508.html) - Raio Laser *Ad-Hoc*
-- [ ] [1509](https://resources.beecrowd.com/repository/UOJ_1509.html) - Contando Ambiguidades *Paradigmas*
-- [ ] [1510](https://resources.beecrowd.com/repository/UOJ_1510.html) - O Passeio Turístico *Paradigmas*
-- [ ] [1511](https://resources.beecrowd.com/repository/UOJ_1511.html) - Tabuleiro GCD *Estruturas e Bibliotecas*
+- [ ] [1508](https://resources.beecrowd.com/repository/UOJ_1508.html) - Raio Laser · *Ad-Hoc*
+- [ ] [1509](https://resources.beecrowd.com/repository/UOJ_1509.html) - Contando Ambiguidades · *Paradigmas*
+- [ ] [1510](https://resources.beecrowd.com/repository/UOJ_1510.html) - O Passeio Turístico · *Paradigmas*
+- [ ] [1511](https://resources.beecrowd.com/repository/UOJ_1511.html) - Tabuleiro GCD · *Estruturas e Bibliotecas*
 - [x] [1512](https://resources.beecrowd.com/repository/UOJ_1512.html) - [Azulejos](https://potigol.github.io/beecrowd/problemas/1500/#1512-azulejos) *Matemática*
-- [ ] [1513](https://resources.beecrowd.com/repository/UOJ_1513.html) - Cavalo *Paradigmas*
+- [ ] [1513](https://resources.beecrowd.com/repository/UOJ_1513.html) - Cavalo · *Paradigmas*
 - [x] [1514](https://resources.beecrowd.com/repository/UOJ_1514.html) - [Competição](https://potigol.github.io/beecrowd/problemas/1500/#1514-competicao) *Ad-Hoc*
 - [x] [1515](https://resources.beecrowd.com/repository/UOJ_1515.html) - [Hello Galaxy](https://potigol.github.io/beecrowd/problemas/1500/#1515-hello-galaxy) *Ad-Hoc*
 - [x] [1516](https://resources.beecrowd.com/repository/UOJ_1516.html) - [Imagem](https://potigol.github.io/beecrowd/problemas/1500/#1516-imagem) *Strings*
-- [ ] [1517](https://resources.beecrowd.com/repository/UOJ_1517.html) - Maçãs *Paradigmas*
-- [ ] [1518](https://resources.beecrowd.com/repository/UOJ_1518.html) - Tartarugas *Ad-Hoc*
-- [ ] [1519](https://resources.beecrowd.com/repository/UOJ_1519.html) - Abreviações *Strings*
-- [ ] [1520](https://resources.beecrowd.com/repository/UOJ_1520.html) - Parafusos e Porcas *Estruturas e Bibliotecas*
+- [ ] [1517](https://resources.beecrowd.com/repository/UOJ_1517.html) - Maçãs · *Paradigmas*
+- [ ] [1518](https://resources.beecrowd.com/repository/UOJ_1518.html) - Tartarugas · *Ad-Hoc*
+- [ ] [1519](https://resources.beecrowd.com/repository/UOJ_1519.html) - Abreviações · *Strings*
+- [ ] [1520](https://resources.beecrowd.com/repository/UOJ_1520.html) - Parafusos e Porcas · *Estruturas e Bibliotecas*
 - [x] [1521](https://resources.beecrowd.com/repository/UOJ_1521.html) - [O Culpado](https://potigol.github.io/beecrowd/problemas/1500/#1521-o-culpado) *Ad-Hoc*
-- [ ] [1522](https://resources.beecrowd.com/repository/UOJ_1522.html) - Jogo das Pilhas *Paradigmas*
-- [ ] [1523](https://resources.beecrowd.com/repository/UOJ_1523.html) - Estacionamento Linear *Estruturas e Bibliotecas*
+- [ ] [1522](https://resources.beecrowd.com/repository/UOJ_1522.html) - Jogo das Pilhas · *Paradigmas*
+- [ ] [1523](https://resources.beecrowd.com/repository/UOJ_1523.html) - Estacionamento Linear · *Estruturas e Bibliotecas*
 - [x] [1524](https://resources.beecrowd.com/repository/UOJ_1524.html) - [Fila do Bandejão](https://potigol.github.io/beecrowd/problemas/1500/#1524-fila-do-bandejao) *Paradigmas*
-- [ ] [1525](https://resources.beecrowd.com/repository/UOJ_1525.html) - Gruntz *Grafos*
-- [ ] [1526](https://resources.beecrowd.com/repository/UOJ_1526.html) - Transportando Lanches *Matemática*
-- [ ] [1527](https://resources.beecrowd.com/repository/UOJ_1527.html) - Guildas *Estruturas e Bibliotecas*
-- [ ] [1528](https://resources.beecrowd.com/repository/UOJ_1528.html) - Cordas Emaranhadas *Ad-Hoc*
-- [ ] [1529](https://resources.beecrowd.com/repository/UOJ_1529.html) - Max, o Louco *Grafos*
-- [ ] [1530](https://resources.beecrowd.com/repository/UOJ_1530.html) - Quantas Substrings? *Strings*
-- [ ] [1531](https://resources.beecrowd.com/repository/UOJ_1531.html) - Fibonacci de Novo! *Matemática*
-- [ ] [1532](https://resources.beecrowd.com/repository/UOJ_1532.html) - Arremesso de Bolas *Ad-Hoc*
+- [ ] [1525](https://resources.beecrowd.com/repository/UOJ_1525.html) - Gruntz · *Grafos*
+- [ ] [1526](https://resources.beecrowd.com/repository/UOJ_1526.html) - Transportando Lanches · *Matemática*
+- [ ] [1527](https://resources.beecrowd.com/repository/UOJ_1527.html) - Guildas · *Estruturas e Bibliotecas*
+- [ ] [1528](https://resources.beecrowd.com/repository/UOJ_1528.html) - Cordas Emaranhadas · *Ad-Hoc*
+- [ ] [1529](https://resources.beecrowd.com/repository/UOJ_1529.html) - Max, o Louco · *Grafos*
+- [ ] [1530](https://resources.beecrowd.com/repository/UOJ_1530.html) - Quantas Substrings? · *Strings*
+- [ ] [1531](https://resources.beecrowd.com/repository/UOJ_1531.html) - Fibonacci de Novo! · *Matemática*
+- [ ] [1532](https://resources.beecrowd.com/repository/UOJ_1532.html) - Arremesso de Bolas · *Ad-Hoc*
 - [x] [1533](https://resources.beecrowd.com/repository/UOJ_1533.html) - [Detetive Watson](https://potigol.github.io/beecrowd/problemas/1500/#1533-detetive-watson) *Ad-Hoc*
 - [x] [1534](https://resources.beecrowd.com/repository/UOJ_1534.html) - [Matriz 123](https://potigol.github.io/beecrowd/problemas/1500/#1534-matriz-123) *Iniciante*
-- [ ] [1535](https://resources.beecrowd.com/repository/UOJ_1535.html) - Números Casal-Solteirão-Solteirona *Estruturas e Bibliotecas*
+- [ ] [1535](https://resources.beecrowd.com/repository/UOJ_1535.html) - Números Casal-Solteirão-Solteirona · *Estruturas e Bibliotecas*
 - [x] [1536](https://resources.beecrowd.com/repository/UOJ_1536.html) - [Libertadores](https://potigol.github.io/beecrowd/problemas/1500/#1536-libertadores) *Ad-Hoc*
 - [x] [1537](https://resources.beecrowd.com/repository/UOJ_1537.html) - [Fila do Banco](https://potigol.github.io/beecrowd/problemas/1500/#1537-fila-do-banco) *Matemática*
-- [ ] [1538](https://resources.beecrowd.com/repository/UOJ_1538.html) - Sequência Alienígena *Estruturas e Bibliotecas*
-- [ ] [1539](https://resources.beecrowd.com/repository/UOJ_1539.html) - Empresa de Telecom *Grafos*
+- [ ] [1538](https://resources.beecrowd.com/repository/UOJ_1538.html) - Sequência Alienígena · *Estruturas e Bibliotecas*
+- [ ] [1539](https://resources.beecrowd.com/repository/UOJ_1539.html) - Empresa de Telecom · *Grafos*
 - [x] [1540](https://resources.beecrowd.com/repository/UOJ_1540.html) - [Planejando a Energia](https://potigol.github.io/beecrowd/problemas/1500/#1540-planejando-a-energia) *Ad-Hoc*
 - [x] [1541](https://resources.beecrowd.com/repository/UOJ_1541.html) - [Construindo Casas](https://potigol.github.io/beecrowd/problemas/1500/#1541-construindo-casas) *Iniciante*
 - [x] [1542](https://resources.beecrowd.com/repository/UOJ_1542.html) - [Lendo Livros](https://potigol.github.io/beecrowd/problemas/1500/#1542-lendo-livros) *Ad-Hoc*
-- [ ] [1543](https://resources.beecrowd.com/repository/UOJ_1543.html) - Quadro Premiado *Paradigmas*
-- [ ] [1544](https://resources.beecrowd.com/repository/UOJ_1544.html) - O Último Dígito Não-Zero *Matemática*
-- [ ] [1545](https://resources.beecrowd.com/repository/UOJ_1545.html) - Cartões II *Paradigmas*
+- [ ] [1543](https://resources.beecrowd.com/repository/UOJ_1543.html) - Quadro Premiado · *Paradigmas*
+- [ ] [1544](https://resources.beecrowd.com/repository/UOJ_1544.html) - O Último Dígito Não-Zero · *Matemática*
+- [ ] [1545](https://resources.beecrowd.com/repository/UOJ_1545.html) - Cartões II · *Paradigmas*
 - [x] [1546](https://resources.beecrowd.com/repository/UOJ_1546.html) - [Feedback](https://potigol.github.io/beecrowd/problemas/1500/#1546-feedback) *Ad-Hoc*
 - [x] [1547](https://resources.beecrowd.com/repository/UOJ_1547.html) - [Adivinha](https://potigol.github.io/beecrowd/problemas/1500/#1547-adivinha) *Ad-Hoc*
 - [x] [1548](https://resources.beecrowd.com/repository/UOJ_1548.html) - [Fila do Recreio](https://potigol.github.io/beecrowd/problemas/1500/#1548-fila-do-recreio) *Estruturas e Bibliotecas*
 - [x] [1549](https://resources.beecrowd.com/repository/UOJ_1549.html) - [Dividindo a Coca](https://potigol.github.io/beecrowd/problemas/1500/#1549-dividindo-a-coca) *Geometria Computacional*
-- [ ] [1550](https://resources.beecrowd.com/repository/UOJ_1550.html) - Inversão *Grafos*
+- [ ] [1550](https://resources.beecrowd.com/repository/UOJ_1550.html) - Inversão · *Grafos*
 - [x] [1551](https://resources.beecrowd.com/repository/UOJ_1551.html) - [Frase Completa](https://potigol.github.io/beecrowd/problemas/1500/#1551-frase-completa) *Strings*
-- [ ] [1552](https://resources.beecrowd.com/repository/UOJ_1552.html) - Resgate em Queda Livre *Grafos*
+- [ ] [1552](https://resources.beecrowd.com/repository/UOJ_1552.html) - Resgate em Queda Livre · *Grafos*
 - [x] [1553](https://resources.beecrowd.com/repository/UOJ_1553.html) - [Perguntas mais Frequentes](https://potigol.github.io/beecrowd/problemas/1500/#1553-perguntas-mais-frequentes) *Ad-Hoc*
-- [ ] [1554](https://resources.beecrowd.com/repository/UOJ_1554.html) - Bilhar N+1 *Matemática*
+- [ ] [1554](https://resources.beecrowd.com/repository/UOJ_1554.html) - Bilhar N+1 · *Matemática*
 - [x] [1555](https://resources.beecrowd.com/repository/UOJ_1555.html) - [Funções](https://potigol.github.io/beecrowd/problemas/1500/#1555-funcoes) *Matemática*
-- [ ] [1556](https://resources.beecrowd.com/repository/UOJ_1556.html) - Removendo Letras *Strings*
+- [ ] [1556](https://resources.beecrowd.com/repository/UOJ_1556.html) - Removendo Letras · *Strings*
 - [x] [1557](https://resources.beecrowd.com/repository/UOJ_1557.html) - [Matriz Quadrada III](https://potigol.github.io/beecrowd/problemas/1500/#1557-matriz-quadrada-iii) *Iniciante*
 - [x] [1558](https://resources.beecrowd.com/repository/UOJ_1558.html) - [Soma de Dois Quadrados](https://potigol.github.io/beecrowd/problemas/1500/#1558-soma-de-dois-quadrados) *Ad-Hoc*
 - [x] [1559](https://resources.beecrowd.com/repository/UOJ_1559.html) - [2048](https://potigol.github.io/beecrowd/problemas/1500/#1559-2048) *Ad-Hoc*
-- [ ] [1560](https://resources.beecrowd.com/repository/UOJ_1560.html) - Energia dos Triângulos *Geometria Computacional*
+- [ ] [1560](https://resources.beecrowd.com/repository/UOJ_1560.html) - Energia dos Triângulos · *Geometria Computacional*
 - [x] [1561](https://resources.beecrowd.com/repository/UOJ_1561.html) - [Relógio Binário](https://potigol.github.io/beecrowd/problemas/1500/#1561-relogio-binario) *Ad-Hoc*
-- [ ] [1562](https://resources.beecrowd.com/repository/UOJ_1562.html) - Escolhendo as Duplas *Grafos*
-- [ ] [1563](https://resources.beecrowd.com/repository/UOJ_1563.html) - O Grande Problema *Matemática*
+- [ ] [1562](https://resources.beecrowd.com/repository/UOJ_1562.html) - Escolhendo as Duplas · *Grafos*
+- [ ] [1563](https://resources.beecrowd.com/repository/UOJ_1563.html) - O Grande Problema · *Matemática*
 - [x] [1564](https://resources.beecrowd.com/repository/UOJ_1564.html) - [Vai Ter Copa?](https://potigol.github.io/beecrowd/problemas/1500/#1564-vai-ter-copa) *Iniciante*
-- [ ] [1565](https://resources.beecrowd.com/repository/UOJ_1565.html) - Ligue os Pontos *Paradigmas*
+- [ ] [1565](https://resources.beecrowd.com/repository/UOJ_1565.html) - Ligue os Pontos · *Paradigmas*
 - [x] [1566](https://resources.beecrowd.com/repository/UOJ_1566.html) - [Altura](https://potigol.github.io/beecrowd/problemas/1500/#1566-altura) *Estruturas e Bibliotecas*
 - [x] [1567](https://resources.beecrowd.com/repository/UOJ_1567.html) - [(2/3/4)-D Sqr/Rects/Cubes/Boxes?](https://potigol.github.io/beecrowd/problemas/1500/#1567-234-d-sqrrectscubesboxes) *Matemática*
-- [ ] [1568](https://resources.beecrowd.com/repository/UOJ_1568.html) - {soma+=i++} até N *Matemática*
-- [ ] [1569](https://resources.beecrowd.com/repository/UOJ_1569.html) - Sobe e Desce *Ad-Hoc*
-- [ ] [1570](https://resources.beecrowd.com/repository/UOJ_1570.html) - Um Dia na Terra da Matemática *Matemática*
-- [ ] [1571](https://resources.beecrowd.com/repository/UOJ_1571.html) - Um Quadrado &amp; Triângulos Equiláteros *Geometria Computacional*
-- [ ] [1572](https://resources.beecrowd.com/repository/UOJ_1572.html) - O Torneio Surreal *Matemática*
+- [ ] [1568](https://resources.beecrowd.com/repository/UOJ_1568.html) - {soma+=i++} até N · *Matemática*
+- [ ] [1569](https://resources.beecrowd.com/repository/UOJ_1569.html) - Sobe e Desce · *Ad-Hoc*
+- [ ] [1570](https://resources.beecrowd.com/repository/UOJ_1570.html) - Um Dia na Terra da Matemática · *Matemática*
+- [ ] [1571](https://resources.beecrowd.com/repository/UOJ_1571.html) - Um Quadrado &amp; Triângulos Equiláteros · *Geometria Computacional*
+- [ ] [1572](https://resources.beecrowd.com/repository/UOJ_1572.html) - O Torneio Surreal · *Matemática*
 - [x] [1573](https://resources.beecrowd.com/repository/UOJ_1573.html) - [Fábrica de Chocolate](https://potigol.github.io/beecrowd/problemas/1500/#1573-fabrica-de-chocolate) *Ad-Hoc*
 - [x] [1574](https://resources.beecrowd.com/repository/UOJ_1574.html) - [Instruções do Robô](https://potigol.github.io/beecrowd/problemas/1500/#1574-instrucoes-do-robo) *Ad-Hoc*
-- [ ] [1575](https://resources.beecrowd.com/repository/UOJ_1575.html) - Perseguindo Don Giovanni *Ad-Hoc*
-- [ ] [1576](https://resources.beecrowd.com/repository/UOJ_1576.html) - O Problema da Linha do Horizonte *Ad-Hoc*
-- [ ] [1577](https://resources.beecrowd.com/repository/UOJ_1577.html) - Polígonos Regulares Construtíveis *Matemática*
-- [ ] [1578](https://resources.beecrowd.com/repository/UOJ_1578.html) - Matriz de Quadrados *Ad-Hoc*
-- [ ] [1579](https://resources.beecrowd.com/repository/UOJ_1579.html) - Transporte de Painéis Solares *Paradigmas*
+- [ ] [1575](https://resources.beecrowd.com/repository/UOJ_1575.html) - Perseguindo Don Giovanni · *Ad-Hoc*
+- [ ] [1576](https://resources.beecrowd.com/repository/UOJ_1576.html) - O Problema da Linha do Horizonte · *Ad-Hoc*
+- [ ] [1577](https://resources.beecrowd.com/repository/UOJ_1577.html) - Polígonos Regulares Construtíveis · *Matemática*
+- [ ] [1578](https://resources.beecrowd.com/repository/UOJ_1578.html) - Matriz de Quadrados · *Ad-Hoc*
+- [ ] [1579](https://resources.beecrowd.com/repository/UOJ_1579.html) - Transporte de Painéis Solares · *Paradigmas*
 - [x] [1580](https://resources.beecrowd.com/repository/UOJ_1580.html) - [Quid Est Veritas? Est Vir Qui Adest!](https://potigol.github.io/beecrowd/problemas/1500/#1580-quid-est-veritas-est-vir-qui-adest) *Matemática*
 - [x] [1581](https://resources.beecrowd.com/repository/UOJ_1581.html) - [Conversa Internacional](https://potigol.github.io/beecrowd/problemas/1500/#1581-conversa-internacional) *Strings*
 - [x] [1582](https://resources.beecrowd.com/repository/UOJ_1582.html) - [O Teorema de Pitágoras](https://potigol.github.io/beecrowd/problemas/1500/#1582-o-teorema-de-pitagoras) *Matemática*
-- [ ] [1583](https://resources.beecrowd.com/repository/UOJ_1583.html) - Contaminação *Grafos*
-- [ ] [1584](https://resources.beecrowd.com/repository/UOJ_1584.html) - Espertofone *Grafos*
+- [ ] [1583](https://resources.beecrowd.com/repository/UOJ_1583.html) - Contaminação · *Grafos*
+- [ ] [1584](https://resources.beecrowd.com/repository/UOJ_1584.html) - Espertofone · *Grafos*
 - [x] [1585](https://resources.beecrowd.com/repository/UOJ_1585.html) - [Fazendo Pandorgas](https://potigol.github.io/beecrowd/problemas/1500/#1585-fazendo-pandorgas) *Matemática*
-- [ ] [1586](https://resources.beecrowd.com/repository/UOJ_1586.html) - Cabo de Guerra *Strings*
-- [ ] [1587](https://resources.beecrowd.com/repository/UOJ_1587.html) - BIT Park *Estruturas e Bibliotecas*
-- [ ] [1588](https://resources.beecrowd.com/repository/UOJ_1588.html) - Ajude a Federação *Ad-Hoc*
+- [ ] [1586](https://resources.beecrowd.com/repository/UOJ_1586.html) - Cabo de Guerra · *Strings*
+- [ ] [1587](https://resources.beecrowd.com/repository/UOJ_1587.html) - BIT Park · *Estruturas e Bibliotecas*
+- [ ] [1588](https://resources.beecrowd.com/repository/UOJ_1588.html) - Ajude a Federação · *Ad-Hoc*
 - [x] [1589](https://resources.beecrowd.com/repository/UOJ_1589.html) - [Bob Conduite](https://potigol.github.io/beecrowd/problemas/1500/#1589-bob-conduite) *Iniciante*
-- [ ] [1590](https://resources.beecrowd.com/repository/UOJ_1590.html) - Cuarenta e Dois *Paradigmas*
-- [ ] [1591](https://resources.beecrowd.com/repository/UOJ_1591.html) - Dia da Vovó *Ad-Hoc*
-- [ ] [1592](https://resources.beecrowd.com/repository/UOJ_1592.html) - Elias e Golias *Grafos*
-- [ ] [1593](https://resources.beecrowd.com/repository/UOJ_1593.html) - Função Binária *Ad-Hoc*
-- [ ] [1594](https://resources.beecrowd.com/repository/UOJ_1594.html) - Guloso *Estruturas e Bibliotecas*
-- [ ] [1595](https://resources.beecrowd.com/repository/UOJ_1595.html) - Humm.. Andar ou Correr.. Eis a Questão *Paradigmas*
-- [ ] [1596](https://resources.beecrowd.com/repository/UOJ_1596.html) - Torneio de Yusuf II *Paradigmas*
-- [ ] [1597](https://resources.beecrowd.com/repository/UOJ_1597.html) - Desmascarando o Empregado do Sultão *Paradigmas*
-- [ ] [1598](https://resources.beecrowd.com/repository/UOJ_1598.html) - O Verdadeiro Valor dos Tapetes *Paradigmas*
-- [ ] [1599](https://resources.beecrowd.com/repository/UOJ_1599.html) - Picos do Átlas *Paradigmas*
+- [ ] [1590](https://resources.beecrowd.com/repository/UOJ_1590.html) - Cuarenta e Dois · *Paradigmas*
+- [ ] [1591](https://resources.beecrowd.com/repository/UOJ_1591.html) - Dia da Vovó · *Ad-Hoc*
+- [ ] [1592](https://resources.beecrowd.com/repository/UOJ_1592.html) - Elias e Golias · *Grafos*
+- [ ] [1593](https://resources.beecrowd.com/repository/UOJ_1593.html) - Função Binária · *Ad-Hoc*
+- [ ] [1594](https://resources.beecrowd.com/repository/UOJ_1594.html) - Guloso · *Estruturas e Bibliotecas*
+- [ ] [1595](https://resources.beecrowd.com/repository/UOJ_1595.html) - Humm.. Andar ou Correr.. Eis a Questão · *Paradigmas*
+- [ ] [1596](https://resources.beecrowd.com/repository/UOJ_1596.html) - Torneio de Yusuf II · *Paradigmas*
+- [ ] [1597](https://resources.beecrowd.com/repository/UOJ_1597.html) - Desmascarando o Empregado do Sultão · *Paradigmas*
+- [ ] [1598](https://resources.beecrowd.com/repository/UOJ_1598.html) - O Verdadeiro Valor dos Tapetes · *Paradigmas*
+- [ ] [1599](https://resources.beecrowd.com/repository/UOJ_1599.html) - Picos do Átlas · *Paradigmas*

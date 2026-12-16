@@ -23,18 +23,18 @@
 - [x] [1020](https://resources.beecrowd.com/repository/UOJ_1020.html) - [Idade em Dias](https://potigol.github.io/beecrowd/problemas/1000/#1020-idade-em-dias) *Iniciante*
 - [x] [1021](https://resources.beecrowd.com/repository/UOJ_1021.html) - [Notas e Moedas](https://potigol.github.io/beecrowd/problemas/1000/#1021-notas-e-moedas) *Iniciante*
 - [x] [1022](https://resources.beecrowd.com/repository/UOJ_1022.html) - [TDA Racional](https://potigol.github.io/beecrowd/problemas/1000/#1022-tda-racional) *Estruturas e Bibliotecas*
-- [ ] [1023](https://resources.beecrowd.com/repository/UOJ_1023.html) - Estiagem *Estruturas e Bibliotecas*
+- [ ] [1023](https://resources.beecrowd.com/repository/UOJ_1023.html) - Estiagem · *Estruturas e Bibliotecas*
 - [x] [1024](https://resources.beecrowd.com/repository/UOJ_1024.html) - [Criptografia](https://potigol.github.io/beecrowd/problemas/1000/#1024-criptografia) *Strings*
 - [x] [1025](https://resources.beecrowd.com/repository/UOJ_1025.html) - [Onde está o Mármore?](https://potigol.github.io/beecrowd/problemas/1000/#1025-onde-esta-o-marmore) *Estruturas e Bibliotecas*
 - [x] [1026](https://resources.beecrowd.com/repository/UOJ_1026.html) - [Carrega ou não Carrega?](https://potigol.github.io/beecrowd/problemas/1000/#1026-carrega-ou-nao-carrega) *Ad-Hoc*
-- [ ] [1027](https://resources.beecrowd.com/repository/UOJ_1027.html) - Onda Crítica *Paradigmas*
+- [ ] [1027](https://resources.beecrowd.com/repository/UOJ_1027.html) - Onda Crítica · *Paradigmas*
 - [x] [1028](https://resources.beecrowd.com/repository/UOJ_1028.html) - [Figurinhas](https://potigol.github.io/beecrowd/problemas/1000/#1028-figurinhas) *Matemática*
 - [x] [1029](https://resources.beecrowd.com/repository/UOJ_1029.html) - [Fibonacci, Quantas Chamadas?](https://potigol.github.io/beecrowd/problemas/1000/#1029-fibonacci-quantas-chamadas) *Paradigmas*
 - [x] [1030](https://resources.beecrowd.com/repository/UOJ_1030.html) - [A Lenda de Flavious Josephus](https://potigol.github.io/beecrowd/problemas/1000/#1030-a-lenda-de-flavious-josephus) *Ad-Hoc*
 - [x] [1031](https://resources.beecrowd.com/repository/UOJ_1031.html) - [Crise de Energia](https://potigol.github.io/beecrowd/problemas/1000/#1031-crise-de-energia) *Ad-Hoc*
 - [x] [1032](https://resources.beecrowd.com/repository/UOJ_1032.html) - [O Primo de Josephus](https://potigol.github.io/beecrowd/problemas/1000/#1032-o-primo-de-josephus) *Ad-Hoc*
-- [ ] [1033](https://resources.beecrowd.com/repository/UOJ_1033.html) - Quantas Chamadas Recursivas? *Paradigmas*
-- [ ] [1034](https://resources.beecrowd.com/repository/UOJ_1034.html) - Festival de Estátuas de Gelo *Paradigmas*
+- [ ] [1033](https://resources.beecrowd.com/repository/UOJ_1033.html) - Quantas Chamadas Recursivas? · *Paradigmas*
+- [ ] [1034](https://resources.beecrowd.com/repository/UOJ_1034.html) - Festival de Estátuas de Gelo · *Paradigmas*
 - [x] [1035](https://resources.beecrowd.com/repository/UOJ_1035.html) - [Teste de Seleção 1](https://potigol.github.io/beecrowd/problemas/1000/#1035-teste-de-selecao-1) *Iniciante*
 - [x] [1036](https://resources.beecrowd.com/repository/UOJ_1036.html) - [Fórmula de Bhaskara](https://potigol.github.io/beecrowd/problemas/1000/#1036-formula-de-bhaskara) *Iniciante*
 - [x] [1037](https://resources.beecrowd.com/repository/UOJ_1037.html) - [Intervalo](https://potigol.github.io/beecrowd/problemas/1000/#1037-intervalo) *Iniciante*
@@ -53,12 +53,12 @@
 - [x] [1050](https://resources.beecrowd.com/repository/UOJ_1050.html) - [DDD](https://potigol.github.io/beecrowd/problemas/1000/#1050-ddd) *Iniciante*
 - [x] [1051](https://resources.beecrowd.com/repository/UOJ_1051.html) - [Imposto de Renda](https://potigol.github.io/beecrowd/problemas/1000/#1051-imposto-de-renda) *Iniciante*
 - [x] [1052](https://resources.beecrowd.com/repository/UOJ_1052.html) - [Mês](https://potigol.github.io/beecrowd/problemas/1000/#1052-mes) *Iniciante*
-- [ ] [1053](https://resources.beecrowd.com/repository/UOJ_1053.html) - Desenho Contínuo *Grafos*
-- [ ] [1054](https://resources.beecrowd.com/repository/UOJ_1054.html) - Sapo Dinâmico *Paradigmas*
-- [ ] [1055](https://resources.beecrowd.com/repository/UOJ_1055.html) - Soma Permutada Elegante *Paradigmas*
-- [ ] [1056](https://resources.beecrowd.com/repository/UOJ_1056.html) - Fatores e Múltiplos *Grafos*
-- [ ] [1057](https://resources.beecrowd.com/repository/UOJ_1057.html) - Chegando Junto *Grafos*
-- [ ] [1058](https://resources.beecrowd.com/repository/UOJ_1058.html) - Zonas de Ataque Independentes *Paradigmas*
+- [ ] [1053](https://resources.beecrowd.com/repository/UOJ_1053.html) - Desenho Contínuo · *Grafos*
+- [ ] [1054](https://resources.beecrowd.com/repository/UOJ_1054.html) - Sapo Dinâmico · *Paradigmas*
+- [ ] [1055](https://resources.beecrowd.com/repository/UOJ_1055.html) - Soma Permutada Elegante · *Paradigmas*
+- [ ] [1056](https://resources.beecrowd.com/repository/UOJ_1056.html) - Fatores e Múltiplos · *Grafos*
+- [ ] [1057](https://resources.beecrowd.com/repository/UOJ_1057.html) - Chegando Junto · *Grafos*
+- [ ] [1058](https://resources.beecrowd.com/repository/UOJ_1058.html) - Zonas de Ataque Independentes · *Paradigmas*
 - [x] [1059](https://resources.beecrowd.com/repository/UOJ_1059.html) - [Números Pares](https://potigol.github.io/beecrowd/problemas/1000/#1059-numeros-pares) *Iniciante*
 - [x] [1060](https://resources.beecrowd.com/repository/UOJ_1060.html) - [Números Positivos](https://potigol.github.io/beecrowd/problemas/1000/#1060-numeros-positivos) *Iniciante*
 - [x] [1061](https://resources.beecrowd.com/repository/UOJ_1061.html) - [Tempo de um Evento](https://potigol.github.io/beecrowd/problemas/1000/#1061-tempo-de-um-evento) *Iniciante*
@@ -81,18 +81,18 @@
 - [x] [1078](https://resources.beecrowd.com/repository/UOJ_1078.html) - [Tabuada](https://potigol.github.io/beecrowd/problemas/1000/#1078-tabuada) *Iniciante*
 - [x] [1079](https://resources.beecrowd.com/repository/UOJ_1079.html) - [Médias Ponderadas](https://potigol.github.io/beecrowd/problemas/1000/#1079-medias-ponderadas) *Iniciante*
 - [x] [1080](https://resources.beecrowd.com/repository/UOJ_1080.html) - [Maior e Posição](https://potigol.github.io/beecrowd/problemas/1000/#1080-maior-e-posicao) *Iniciante*
-- [ ] [1081](https://resources.beecrowd.com/repository/UOJ_1081.html) - DFSr - Hierarquia de Profundidade *Grafos*
-- [ ] [1082](https://resources.beecrowd.com/repository/UOJ_1082.html) - Componentes Conexos *Grafos*
-- [ ] [1083](https://resources.beecrowd.com/repository/UOJ_1083.html) - LEXSIM - Avaliador Lexico e Sintático *Estruturas e Bibliotecas*
+- [ ] [1081](https://resources.beecrowd.com/repository/UOJ_1081.html) - DFSr - Hierarquia de Profundidade · *Grafos*
+- [ ] [1082](https://resources.beecrowd.com/repository/UOJ_1082.html) - Componentes Conexos · *Grafos*
+- [ ] [1083](https://resources.beecrowd.com/repository/UOJ_1083.html) - LEXSIM - Avaliador Lexico e Sintático · *Estruturas e Bibliotecas*
 - [x] [1084](https://resources.beecrowd.com/repository/UOJ_1084.html) - [Apagando e Ganhando](https://potigol.github.io/beecrowd/problemas/1000/#1084-apagando-e-ganhando) *Paradigmas*
-- [ ] [1085](https://resources.beecrowd.com/repository/UOJ_1085.html) - Babel *Grafos*
-- [ ] [1086](https://resources.beecrowd.com/repository/UOJ_1086.html) - O Salão do Clube *Ad-Hoc*
+- [ ] [1085](https://resources.beecrowd.com/repository/UOJ_1085.html) - Babel · *Grafos*
+- [ ] [1086](https://resources.beecrowd.com/repository/UOJ_1086.html) - O Salão do Clube · *Ad-Hoc*
 - [x] [1087](https://resources.beecrowd.com/repository/UOJ_1087.html) - [Dama](https://potigol.github.io/beecrowd/problemas/1000/#1087-dama) *Ad-Hoc*
-- [ ] [1088](https://resources.beecrowd.com/repository/UOJ_1088.html) - Bolhas e Baldes *Estruturas e Bibliotecas*
+- [ ] [1088](https://resources.beecrowd.com/repository/UOJ_1088.html) - Bolhas e Baldes · *Estruturas e Bibliotecas*
 - [x] [1089](https://resources.beecrowd.com/repository/UOJ_1089.html) - [Loop Musical](https://potigol.github.io/beecrowd/problemas/1000/#1089-loop-musical) *Ad-Hoc*
-- [ ] [1090](https://resources.beecrowd.com/repository/UOJ_1090.html) - Set *Ad-Hoc*
+- [ ] [1090](https://resources.beecrowd.com/repository/UOJ_1090.html) - Set · *Ad-Hoc*
 - [x] [1091](https://resources.beecrowd.com/repository/UOJ_1091.html) - [Divisão da Nlogônia](https://potigol.github.io/beecrowd/problemas/1000/#1091-divisao-da-nlogonia) *Ad-Hoc*
-- [ ] [1092](https://resources.beecrowd.com/repository/UOJ_1092.html) - Maior Subseqüência Crescente *Ad-Hoc*
+- [ ] [1092](https://resources.beecrowd.com/repository/UOJ_1092.html) - Maior Subseqüência Crescente · *Ad-Hoc*
 - [x] [1093](https://resources.beecrowd.com/repository/UOJ_1093.html) - [Vampiros](https://potigol.github.io/beecrowd/problemas/1000/#1093-vampiros) *Matemática*
 - [x] [1094](https://resources.beecrowd.com/repository/UOJ_1094.html) - [Experiências](https://potigol.github.io/beecrowd/problemas/1000/#1094-experiencias) *Iniciante*
 - [x] [1095](https://resources.beecrowd.com/repository/UOJ_1095.html) - [Sequencia IJ 1](https://potigol.github.io/beecrowd/problemas/1000/#1095-sequencia-ij-1) *Iniciante*

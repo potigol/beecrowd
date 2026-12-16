@@ -13,90 +13,90 @@
 - [x] [2610](https://resources.beecrowd.com/repository/UOJ_2610.html) - [Valor Médio dos Produtos](https://potigol.github.io/beecrowd/problemas/2600/#2610-valor-medio-dos-produtos) *SQL*
 - [x] [2611](https://resources.beecrowd.com/repository/UOJ_2611.html) - [Filmes de Ação](https://potigol.github.io/beecrowd/problemas/2600/#2611-filmes-de-acao) *SQL*
 - [ ] [2612](https://resources.beecrowd.com/repository/UOJ_2612.html) - Os Atores Silva
-- [ ] [2613](https://resources.beecrowd.com/repository/UOJ_2613.html) - Filmes em Promoção *SQL*
-- [ ] [2614](https://resources.beecrowd.com/repository/UOJ_2614.html) - Locações de Setembro *SQL*
-- [ ] [2615](https://resources.beecrowd.com/repository/UOJ_2615.html) - Expandindo o Negocio *SQL*
-- [ ] [2616](https://resources.beecrowd.com/repository/UOJ_2616.html) - Nenhuma Locação *SQL*
-- [ ] [2617](https://resources.beecrowd.com/repository/UOJ_2617.html) - Fornecedor Ajax SA *SQL*
-- [ ] [2618](https://resources.beecrowd.com/repository/UOJ_2618.html) - Produtos Importados *SQL*
-- [ ] [2619](https://resources.beecrowd.com/repository/UOJ_2619.html) - Super Luxo *SQL*
-- [ ] [2620](https://resources.beecrowd.com/repository/UOJ_2620.html) - Pedidos no Primeiro Semestre *SQL*
-- [ ] [2621](https://resources.beecrowd.com/repository/UOJ_2621.html) - Quantidades Entre 10 e 20 *SQL*
-- [ ] [2622](https://resources.beecrowd.com/repository/UOJ_2622.html) - Pessoas Jurídicas *SQL*
-- [ ] [2623](https://resources.beecrowd.com/repository/UOJ_2623.html) - Categorias com Vários Produtos *SQL*
-- [ ] [2624](https://resources.beecrowd.com/repository/UOJ_2624.html) - Quantidades de Cidades por Clientes *SQL*
-- [ ] [2625](https://resources.beecrowd.com/repository/UOJ_2625.html) - Máscara de CPF *SQL*
+- [ ] [2613](https://resources.beecrowd.com/repository/UOJ_2613.html) - Filmes em Promoção · *SQL*
+- [ ] [2614](https://resources.beecrowd.com/repository/UOJ_2614.html) - Locações de Setembro · *SQL*
+- [ ] [2615](https://resources.beecrowd.com/repository/UOJ_2615.html) - Expandindo o Negocio · *SQL*
+- [ ] [2616](https://resources.beecrowd.com/repository/UOJ_2616.html) - Nenhuma Locação · *SQL*
+- [ ] [2617](https://resources.beecrowd.com/repository/UOJ_2617.html) - Fornecedor Ajax SA · *SQL*
+- [ ] [2618](https://resources.beecrowd.com/repository/UOJ_2618.html) - Produtos Importados · *SQL*
+- [ ] [2619](https://resources.beecrowd.com/repository/UOJ_2619.html) - Super Luxo · *SQL*
+- [ ] [2620](https://resources.beecrowd.com/repository/UOJ_2620.html) - Pedidos no Primeiro Semestre · *SQL*
+- [ ] [2621](https://resources.beecrowd.com/repository/UOJ_2621.html) - Quantidades Entre 10 e 20 · *SQL*
+- [ ] [2622](https://resources.beecrowd.com/repository/UOJ_2622.html) - Pessoas Jurídicas · *SQL*
+- [ ] [2623](https://resources.beecrowd.com/repository/UOJ_2623.html) - Categorias com Vários Produtos · *SQL*
+- [ ] [2624](https://resources.beecrowd.com/repository/UOJ_2624.html) - Quantidades de Cidades por Clientes · *SQL*
+- [ ] [2625](https://resources.beecrowd.com/repository/UOJ_2625.html) - Máscara de CPF · *SQL*
 - [x] [2626](https://resources.beecrowd.com/repository/UOJ_2626.html) - [Turma do JB6](https://potigol.github.io/beecrowd/problemas/2600/#2626-turma-do-jb6) *Iniciante*
-- [ ] [2627](https://resources.beecrowd.com/repository/UOJ_2627.html) - Bonde de Autômatos *Ad-Hoc*
-- [ ] [2628](https://resources.beecrowd.com/repository/UOJ_2628.html) - Caça ao Tesouro *Ad-Hoc*
-- [ ] [2629](https://resources.beecrowd.com/repository/UOJ_2629.html) - Rodoido *Ad-Hoc*
+- [ ] [2627](https://resources.beecrowd.com/repository/UOJ_2627.html) - Bonde de Autômatos · *Ad-Hoc*
+- [ ] [2628](https://resources.beecrowd.com/repository/UOJ_2628.html) - Caça ao Tesouro · *Ad-Hoc*
+- [ ] [2629](https://resources.beecrowd.com/repository/UOJ_2629.html) - Rodoido · *Ad-Hoc*
 - [x] [2630](https://resources.beecrowd.com/repository/UOJ_2630.html) - [Escala de Cinza](https://potigol.github.io/beecrowd/problemas/2600/#2630-escala-de-cinza) *Iniciante*
-- [ ] [2631](https://resources.beecrowd.com/repository/UOJ_2631.html) - Formando Duplas *Grafos*
+- [ ] [2631](https://resources.beecrowd.com/repository/UOJ_2631.html) - Formando Duplas · *Grafos*
 - [x] [2632](https://resources.beecrowd.com/repository/UOJ_2632.html) - [Magic and Sword](https://potigol.github.io/beecrowd/problemas/2600/#2632-magic-and-sword) *Iniciante*
 - [x] [2633](https://resources.beecrowd.com/repository/UOJ_2633.html) - [Churras no Yuri](https://potigol.github.io/beecrowd/problemas/2600/#2633-churras-no-yuri) *Estruturas e Bibliotecas*
-- [ ] [2634](https://resources.beecrowd.com/repository/UOJ_2634.html) - Em Prol da Ciência *Ad-Hoc*
+- [ ] [2634](https://resources.beecrowd.com/repository/UOJ_2634.html) - Em Prol da Ciência · *Ad-Hoc*
 - [x] [2635](https://resources.beecrowd.com/repository/UOJ_2635.html) - [Navegador Web](https://potigol.github.io/beecrowd/problemas/2600/#2635-navegador-web) *Strings*
-- [ ] [2636](https://resources.beecrowd.com/repository/UOJ_2636.html) - 3-RSA *Matemática*
-- [ ] [2637](https://resources.beecrowd.com/repository/UOJ_2637.html) - Casa do Batera *Grafos*
+- [ ] [2636](https://resources.beecrowd.com/repository/UOJ_2636.html) - 3-RSA · *Matemática*
+- [ ] [2637](https://resources.beecrowd.com/repository/UOJ_2637.html) - Casa do Batera · *Grafos*
 - [ ] [2638](https://resources.beecrowd.com/repository/UOJ_2638.html) - Construção de um Aeroporto
-- [ ] [2639](https://resources.beecrowd.com/repository/UOJ_2639.html) - Cluedo *Ad-Hoc*
-- [ ] [2640](https://resources.beecrowd.com/repository/UOJ_2640.html) - Missão Improvável *Geometria Computacional*
-- [ ] [2641](https://resources.beecrowd.com/repository/UOJ_2641.html) - Dinheiro por Nada *Ad-Hoc*
+- [ ] [2639](https://resources.beecrowd.com/repository/UOJ_2639.html) - Cluedo · *Ad-Hoc*
+- [ ] [2640](https://resources.beecrowd.com/repository/UOJ_2640.html) - Missão Improvável · *Geometria Computacional*
+- [ ] [2641](https://resources.beecrowd.com/repository/UOJ_2641.html) - Dinheiro por Nada · *Ad-Hoc*
 - [ ] [2642](https://resources.beecrowd.com/repository/UOJ_2642.html) - Necessidade por Velocidade
-- [ ] [2643](https://resources.beecrowd.com/repository/UOJ_2643.html) - Posterizar *Ad-Hoc*
-- [ ] [2644](https://resources.beecrowd.com/repository/UOJ_2644.html) - Replicate Replicate Rfplicbte *Ad-Hoc*
-- [ ] [2645](https://resources.beecrowd.com/repository/UOJ_2645.html) - Scenery *Ad-Hoc*
-- [ ] [2646](https://resources.beecrowd.com/repository/UOJ_2646.html) - Secret Chamber at Mount Rushmore *Grafos*
+- [ ] [2643](https://resources.beecrowd.com/repository/UOJ_2643.html) - Posterizar · *Ad-Hoc*
+- [ ] [2644](https://resources.beecrowd.com/repository/UOJ_2644.html) - Replicate Replicate Rfplicbte · *Ad-Hoc*
+- [ ] [2645](https://resources.beecrowd.com/repository/UOJ_2645.html) - Scenery · *Ad-Hoc*
+- [ ] [2646](https://resources.beecrowd.com/repository/UOJ_2646.html) - Secret Chamber at Mount Rushmore · *Grafos*
 - [ ] [2647](https://resources.beecrowd.com/repository/UOJ_2647.html) - Son of Pipe Stream
-- [ ] [2648](https://resources.beecrowd.com/repository/UOJ_2648.html) - Tarot Sham Boast *Ad-Hoc*
+- [ ] [2648](https://resources.beecrowd.com/repository/UOJ_2648.html) - Tarot Sham Boast · *Ad-Hoc*
 - [ ] [2649](https://resources.beecrowd.com/repository/UOJ_2649.html) - Visual Python++
 - [x] [2650](https://resources.beecrowd.com/repository/UOJ_2650.html) - [Construindo Muralhas](https://potigol.github.io/beecrowd/problemas/2600/#2650-construindo-muralhas) *Ad-Hoc*
 - [x] [2651](https://resources.beecrowd.com/repository/UOJ_2651.html) - [Link Bolado](https://potigol.github.io/beecrowd/problemas/2600/#2651-link-bolado) *Strings*
-- [ ] [2652](https://resources.beecrowd.com/repository/UOJ_2652.html) - Quantas Árvores? *Grafos*
+- [ ] [2652](https://resources.beecrowd.com/repository/UOJ_2652.html) - Quantas Árvores? · *Grafos*
 - [x] [2653](https://resources.beecrowd.com/repository/UOJ_2653.html) - [Dijkstra](https://potigol.github.io/beecrowd/problemas/2600/#2653-dijkstra) *Iniciante*
 - [x] [2654](https://resources.beecrowd.com/repository/UOJ_2654.html) - [Godofor](https://potigol.github.io/beecrowd/problemas/2600/#2654-godofor) *Estruturas e Bibliotecas*
-- [ ] [2655](https://resources.beecrowd.com/repository/UOJ_2655.html) - Trilha Perigosa *Estruturas e Bibliotecas*
-- [ ] [2656](https://resources.beecrowd.com/repository/UOJ_2656.html) - Rhombus *Estruturas e Bibliotecas*
-- [ ] [2657](https://resources.beecrowd.com/repository/UOJ_2657.html) - Sensate *Grafos*
-- [ ] [2658](https://resources.beecrowd.com/repository/UOJ_2658.html) - Acordes Intergaláticos *Estruturas e Bibliotecas*
-- [ ] [2659](https://resources.beecrowd.com/repository/UOJ_2659.html) - Brincadeira *Ad-Hoc*
-- [ ] [2660](https://resources.beecrowd.com/repository/UOJ_2660.html) - Cigarras Periódicas *Matemática*
+- [ ] [2655](https://resources.beecrowd.com/repository/UOJ_2655.html) - Trilha Perigosa · *Estruturas e Bibliotecas*
+- [ ] [2656](https://resources.beecrowd.com/repository/UOJ_2656.html) - Rhombus · *Estruturas e Bibliotecas*
+- [ ] [2657](https://resources.beecrowd.com/repository/UOJ_2657.html) - Sensate · *Grafos*
+- [ ] [2658](https://resources.beecrowd.com/repository/UOJ_2658.html) - Acordes Intergaláticos · *Estruturas e Bibliotecas*
+- [ ] [2659](https://resources.beecrowd.com/repository/UOJ_2659.html) - Brincadeira · *Ad-Hoc*
+- [ ] [2660](https://resources.beecrowd.com/repository/UOJ_2660.html) - Cigarras Periódicas · *Matemática*
 - [x] [2661](https://resources.beecrowd.com/repository/UOJ_2661.html) - [Despojados](https://potigol.github.io/beecrowd/problemas/2600/#2661-despojados) *Matemática*
-- [ ] [2662](https://resources.beecrowd.com/repository/UOJ_2662.html) - Escala Musical *Ad-Hoc*
+- [ ] [2662](https://resources.beecrowd.com/repository/UOJ_2662.html) - Escala Musical · *Ad-Hoc*
 - [x] [2663](https://resources.beecrowd.com/repository/UOJ_2663.html) - [Fase](https://potigol.github.io/beecrowd/problemas/2600/#2663-fase) *Iniciante*
-- [ ] [2664](https://resources.beecrowd.com/repository/UOJ_2664.html) - Ginástica *Paradigmas*
-- [ ] [2665](https://resources.beecrowd.com/repository/UOJ_2665.html) - Hipercampo *Geometria Computacional*
-- [ ] [2666](https://resources.beecrowd.com/repository/UOJ_2666.html) - Imposto Real *Grafos*
+- [ ] [2664](https://resources.beecrowd.com/repository/UOJ_2664.html) - Ginástica · *Paradigmas*
+- [ ] [2665](https://resources.beecrowd.com/repository/UOJ_2665.html) - Hipercampo · *Geometria Computacional*
+- [ ] [2666](https://resources.beecrowd.com/repository/UOJ_2666.html) - Imposto Real · *Grafos*
 - [x] [2667](https://resources.beecrowd.com/repository/UOJ_2667.html) - [Jogo de Boca](https://potigol.github.io/beecrowd/problemas/2600/#2667-jogo-de-boca) *Matemática*
-- [ ] [2668](https://resources.beecrowd.com/repository/UOJ_2668.html) - K-ésimo *Matemática*
-- [ ] [2669](https://resources.beecrowd.com/repository/UOJ_2669.html) - Laboratório de Biotecnologia *Strings*
+- [ ] [2668](https://resources.beecrowd.com/repository/UOJ_2668.html) - K-ésimo · *Matemática*
+- [ ] [2669](https://resources.beecrowd.com/repository/UOJ_2669.html) - Laboratório de Biotecnologia · *Strings*
 - [x] [2670](https://resources.beecrowd.com/repository/UOJ_2670.html) - [Máquina de Café](https://potigol.github.io/beecrowd/problemas/2600/#2670-maquina-de-cafe) *Iniciante*
-- [ ] [2671](https://resources.beecrowd.com/repository/UOJ_2671.html) - Decodificando o Texto *Estruturas e Bibliotecas*
-- [ ] [2672](https://resources.beecrowd.com/repository/UOJ_2672.html) - Máscara de Rede *Ad-Hoc*
-- [ ] [2673](https://resources.beecrowd.com/repository/UOJ_2673.html) - Resistores Série e Paralelo *Ad-Hoc*
+- [ ] [2671](https://resources.beecrowd.com/repository/UOJ_2671.html) - Decodificando o Texto · *Estruturas e Bibliotecas*
+- [ ] [2672](https://resources.beecrowd.com/repository/UOJ_2672.html) - Máscara de Rede · *Ad-Hoc*
+- [ ] [2673](https://resources.beecrowd.com/repository/UOJ_2673.html) - Resistores Série e Paralelo · *Ad-Hoc*
 - [x] [2674](https://resources.beecrowd.com/repository/UOJ_2674.html) - [Super Primos: Ativar!](https://potigol.github.io/beecrowd/problemas/2600/#2674-super-primos-ativar) *Matemática*
-- [ ] [2675](https://resources.beecrowd.com/repository/UOJ_2675.html) - Rouba Monte *Ad-Hoc*
-- [ ] [2676](https://resources.beecrowd.com/repository/UOJ_2676.html) - Cidade no Centro *Grafos*
-- [ ] [2677](https://resources.beecrowd.com/repository/UOJ_2677.html) - Par ou Ímpar *Paradigmas*
-- [ ] [2678](https://resources.beecrowd.com/repository/UOJ_2678.html) - Discagem de Voz *Strings*
+- [ ] [2675](https://resources.beecrowd.com/repository/UOJ_2675.html) - Rouba Monte · *Ad-Hoc*
+- [ ] [2676](https://resources.beecrowd.com/repository/UOJ_2676.html) - Cidade no Centro · *Grafos*
+- [ ] [2677](https://resources.beecrowd.com/repository/UOJ_2677.html) - Par ou Ímpar · *Paradigmas*
+- [ ] [2678](https://resources.beecrowd.com/repository/UOJ_2678.html) - Discagem de Voz · *Strings*
 - [x] [2679](https://resources.beecrowd.com/repository/UOJ_2679.html) - [Sucessor Par](https://potigol.github.io/beecrowd/problemas/2600/#2679-sucessor-par) *Ad-Hoc*
-- [ ] [2680](https://resources.beecrowd.com/repository/UOJ_2680.html) - Folha de Pagamentos *Matemática*
+- [ ] [2680](https://resources.beecrowd.com/repository/UOJ_2680.html) - Folha de Pagamentos · *Matemática*
 - [x] [2681](https://resources.beecrowd.com/repository/UOJ_2681.html) - [Macacos da Torre de Hanoi](https://potigol.github.io/beecrowd/problemas/2600/#2681-macacos-da-torre-de-hanoi) *Matemática*
-- [ ] [2682](https://resources.beecrowd.com/repository/UOJ_2682.html) - Detector de Falhas *Ad-Hoc*
-- [ ] [2683](https://resources.beecrowd.com/repository/UOJ_2683.html) - Espaço de Projeto *Grafos*
-- [ ] [2684](https://resources.beecrowd.com/repository/UOJ_2684.html) - Ajude o Professor Webscript!! *Ad-Hoc*
+- [ ] [2682](https://resources.beecrowd.com/repository/UOJ_2682.html) - Detector de Falhas · *Ad-Hoc*
+- [ ] [2683](https://resources.beecrowd.com/repository/UOJ_2683.html) - Espaço de Projeto · *Grafos*
+- [ ] [2684](https://resources.beecrowd.com/repository/UOJ_2684.html) - Ajude o Professor Webscript!! · *Ad-Hoc*
 - [x] [2685](https://resources.beecrowd.com/repository/UOJ_2685.html) - [A Mudança](https://potigol.github.io/beecrowd/problemas/2600/#2685-a-mudanca) *Iniciante*
 - [x] [2686](https://resources.beecrowd.com/repository/UOJ_2686.html) - [A Mudança Continua!!](https://potigol.github.io/beecrowd/problemas/2600/#2686-a-mudanca-continua) *Iniciante*
 - [x] [2687](https://resources.beecrowd.com/repository/UOJ_2687.html) - [Dominação Bacteriana](https://potigol.github.io/beecrowd/problemas/2600/#2687-dominacao-bacteriana) *Grafos*
-- [ ] [2688](https://resources.beecrowd.com/repository/UOJ_2688.html) - Escolhendo um Lugar *Grafos*
-- [ ] [2689](https://resources.beecrowd.com/repository/UOJ_2689.html) - Jogo do Mião *Ad-Hoc*
+- [ ] [2688](https://resources.beecrowd.com/repository/UOJ_2688.html) - Escolhendo um Lugar · *Grafos*
+- [ ] [2689](https://resources.beecrowd.com/repository/UOJ_2689.html) - Jogo do Mião · *Ad-Hoc*
 - [x] [2690](https://resources.beecrowd.com/repository/UOJ_2690.html) - [Nova Senha RA](https://potigol.github.io/beecrowd/problemas/2600/#2690-nova-senha-ra) *Strings*
 - [x] [2691](https://resources.beecrowd.com/repository/UOJ_2691.html) - [O Matemático](https://potigol.github.io/beecrowd/problemas/2600/#2691-o-matematico) *Strings*
-- [ ] [2692](https://resources.beecrowd.com/repository/UOJ_2692.html) - Teclado Zoeiro *Strings*
+- [ ] [2692](https://resources.beecrowd.com/repository/UOJ_2692.html) - Teclado Zoeiro · *Strings*
 - [x] [2693](https://resources.beecrowd.com/repository/UOJ_2693.html) - [Van](https://potigol.github.io/beecrowd/problemas/2600/#2693-van) *Estruturas e Bibliotecas*
 - [x] [2694](https://resources.beecrowd.com/repository/UOJ_2694.html) - [Problema com a Calculadora](https://potigol.github.io/beecrowd/problemas/2600/#2694-problema-com-a-calculadora) *Strings*
-- [ ] [2695](https://resources.beecrowd.com/repository/UOJ_2695.html) - Arrumando Lajotas *Geometria Computacional*
+- [ ] [2695](https://resources.beecrowd.com/repository/UOJ_2695.html) - Arrumando Lajotas · *Geometria Computacional*
 - [ ] [2696](https://resources.beecrowd.com/repository/UOJ_2696.html) - ICPC Bugado
-- [ ] [2697](https://resources.beecrowd.com/repository/UOJ_2697.html) - Sequencia Completa de Naebbirac *Strings*
-- [ ] [2698](https://resources.beecrowd.com/repository/UOJ_2698.html) - Dispositivo Assombrado *Estruturas e Bibliotecas*
-- [ ] [2699](https://resources.beecrowd.com/repository/UOJ_2699.html) - Enigma *Paradigmas*
+- [ ] [2697](https://resources.beecrowd.com/repository/UOJ_2697.html) - Sequencia Completa de Naebbirac · *Strings*
+- [ ] [2698](https://resources.beecrowd.com/repository/UOJ_2698.html) - Dispositivo Assombrado · *Estruturas e Bibliotecas*
+- [ ] [2699](https://resources.beecrowd.com/repository/UOJ_2699.html) - Enigma · *Paradigmas*

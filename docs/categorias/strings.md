@@ -1,4 +1,4 @@
-# Strings (87 / 157)
+# Strings (88 / 157)
 
 ## Problemas resolvidos
 
@@ -89,6 +89,7 @@
 - [x] [3311](https://resources.beecrowd.com/repository/UOJ_3311.html) - [Hudinho e o seu Trabalho](https://potigol.github.io/beecrowd/problemas/3300/#3311-hudinho-e-o-seu-trabalho)
 - [x] [3313](https://resources.beecrowd.com/repository/UOJ_3313.html) - [Jogo de Palavras](https://potigol.github.io/beecrowd/problemas/3300/#3313-jogo-de-palavras)
 - [x] [3358](https://resources.beecrowd.com/repository/UOJ_3358.html) - [Sobrenome Não é Fácil](https://potigol.github.io/beecrowd/problemas/3300/#3358-sobrenome-nao-e-facil)
+- [x] [3508](https://judge.beecrowd.com/pt/problems/fullscreen/3508) - [Números binários](https://potigol.github.io/beecrowd/problemas/3500/#3508-numeros-binarios)
 
 ## Problemas não resolvidos
 
@@ -160,5 +161,4 @@
 - [ ] [3347](https://resources.beecrowd.com/repository/UOJ_3347.html) - Ancestralidade
 - [ ] [3353](https://resources.beecrowd.com/repository/UOJ_3353.html) - Araucárias e a Gralha Azul de Três Olhos
 - [ ] [3504](https://judge.beecrowd.com/pt/problems/fullscreen/3504) - Frase palíndromo
-- [ ] [3508](https://judge.beecrowd.com/pt/problems/fullscreen/3508) - Números binários
 - [ ] [3532](https://judge.beecrowd.com/pt/problems/fullscreen/3532) - O H da Luana

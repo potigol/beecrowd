@@ -1,4 +1,4 @@
-# Matemática (12 / 24)
+# Matemática (13 / 24)
 
 ## Problemas resolvidos
 
@@ -14,6 +14,7 @@
 - [x] [3154](https://resources.beecrowd.com/repository/UOJ_3154.html) - [A Grande Festa](https://potigol.github.io/beecrowd/problemas/3100/#3154-a-grande-festa)
 - [x] [3308](https://resources.beecrowd.com/repository/UOJ_3308.html) - [Elevador](https://potigol.github.io/beecrowd/problemas/3300/#3308-elevador)
 - [x] [3312](https://resources.beecrowd.com/repository/UOJ_3312.html) - [Imberbe Matemático](https://potigol.github.io/beecrowd/problemas/3300/#3312-imberbe-matematico)
+- [x] [3512](https://judge.beecrowd.com/pt/problems/fullscreen/3512) - [Ano perfeito](https://potigol.github.io/beecrowd/problemas/3500/#3512-ano-perfeito)
 
 ## Problemas não resolvidos
 
@@ -25,7 +26,6 @@
 - [ ] [3002](https://resources.beecrowd.com/repository/UOJ_3002.html) - Salve a Lilly!
 - [ ] [3304](https://resources.beecrowd.com/repository/UOJ_3304.html) - Alguma Sorte!
 - [ ] [3502](https://judge.beecrowd.com/pt/problems/fullscreen/3502) - Montagem de looks
-- [ ] [3512](https://judge.beecrowd.com/pt/problems/fullscreen/3512) - Ano perfeito
 - [ ] [3516](https://judge.beecrowd.com/pt/problems/fullscreen/3516) - Jogo da Multiplicação
 - [ ] [3517](https://judge.beecrowd.com/pt/problems/fullscreen/3517) - Divisores
 - [ ] [3519](https://judge.beecrowd.com/pt/problems/fullscreen/3519) - O Código de Whis

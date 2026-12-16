@@ -1,58 +1,58 @@
 # Problemas 1100 (74/100)
 
-- [ ] [1100](https://resources.beecrowd.com/repository/UOJ_1100.html) - Movimentos do Cavalo *Grafos*
+- [ ] [1100](https://resources.beecrowd.com/repository/UOJ_1100.html) - Movimentos do Cavalo · *Grafos*
 - [x] [1101](https://resources.beecrowd.com/repository/UOJ_1101.html) - [Sequência de Números e Soma](https://potigol.github.io/beecrowd/problemas/1100/#1101-sequencia-de-numeros-e-soma) *Iniciante*
-- [ ] [1102](https://resources.beecrowd.com/repository/UOJ_1102.html) - Ataque Fulminante *Geometria Computacional*
+- [ ] [1102](https://resources.beecrowd.com/repository/UOJ_1102.html) - Ataque Fulminante · *Geometria Computacional*
 - [x] [1103](https://resources.beecrowd.com/repository/UOJ_1103.html) - [Alarme Despertador](https://potigol.github.io/beecrowd/problemas/1100/#1103-alarme-despertador) *Ad-Hoc*
 - [x] [1104](https://resources.beecrowd.com/repository/UOJ_1104.html) - [Troca de Cartas](https://potigol.github.io/beecrowd/problemas/1100/#1104-troca-de-cartas) *Ad-Hoc*
 - [x] [1105](https://resources.beecrowd.com/repository/UOJ_1105.html) - [Sub-prime](https://potigol.github.io/beecrowd/problemas/1100/#1105-sub-prime) *Ad-Hoc*
-- [ ] [1106](https://resources.beecrowd.com/repository/UOJ_1106.html) - Dragster *Paradigmas*
+- [ ] [1106](https://resources.beecrowd.com/repository/UOJ_1106.html) - Dragster · *Paradigmas*
 - [x] [1107](https://resources.beecrowd.com/repository/UOJ_1107.html) - [Escultura à Laser](https://potigol.github.io/beecrowd/problemas/1100/#1107-escultura-a-laser) *Ad-Hoc*
-- [ ] [1108](https://resources.beecrowd.com/repository/UOJ_1108.html) - Torres de Telefonia Celular *Geometria Computacional*
-- [ ] [1109](https://resources.beecrowd.com/repository/UOJ_1109.html) - Burlando a Maratona *Ad-Hoc*
+- [ ] [1108](https://resources.beecrowd.com/repository/UOJ_1108.html) - Torres de Telefonia Celular · *Geometria Computacional*
+- [ ] [1109](https://resources.beecrowd.com/repository/UOJ_1109.html) - Burlando a Maratona · *Ad-Hoc*
 - [x] [1110](https://resources.beecrowd.com/repository/UOJ_1110.html) - [Jogando Cartas Fora](https://potigol.github.io/beecrowd/problemas/1100/#1110-jogando-cartas-fora) *Estruturas e Bibliotecas*
-- [ ] [1111](https://resources.beecrowd.com/repository/UOJ_1111.html) - Desrugenstein *Grafos*
-- [ ] [1112](https://resources.beecrowd.com/repository/UOJ_1112.html) - Schweisen *Estruturas e Bibliotecas*
+- [ ] [1111](https://resources.beecrowd.com/repository/UOJ_1111.html) - Desrugenstein · *Grafos*
+- [ ] [1112](https://resources.beecrowd.com/repository/UOJ_1112.html) - Schweisen · *Estruturas e Bibliotecas*
 - [x] [1113](https://resources.beecrowd.com/repository/UOJ_1113.html) - [Crescente e Decrescente](https://potigol.github.io/beecrowd/problemas/1100/#1113-crescente-e-decrescente) *Iniciante*
 - [x] [1114](https://resources.beecrowd.com/repository/UOJ_1114.html) - [Senha Fixa](https://potigol.github.io/beecrowd/problemas/1100/#1114-senha-fixa) *Iniciante*
 - [x] [1115](https://resources.beecrowd.com/repository/UOJ_1115.html) - [Quadrante](https://potigol.github.io/beecrowd/problemas/1100/#1115-quadrante) *Iniciante*
 - [x] [1116](https://resources.beecrowd.com/repository/UOJ_1116.html) - [Dividindo X por Y](https://potigol.github.io/beecrowd/problemas/1100/#1116-dividindo-x-por-y) *Iniciante*
 - [x] [1117](https://resources.beecrowd.com/repository/UOJ_1117.html) - [Validação de Nota](https://potigol.github.io/beecrowd/problemas/1100/#1117-validacao-de-nota) *Iniciante*
 - [x] [1118](https://resources.beecrowd.com/repository/UOJ_1118.html) - [Várias Notas Com Validação](https://potigol.github.io/beecrowd/problemas/1100/#1118-varias-notas-com-validacao) *Iniciante*
-- [ ] [1119](https://resources.beecrowd.com/repository/UOJ_1119.html) - A Fila de Desempregados *Estruturas e Bibliotecas*
+- [ ] [1119](https://resources.beecrowd.com/repository/UOJ_1119.html) - A Fila de Desempregados · *Estruturas e Bibliotecas*
 - [x] [1120](https://resources.beecrowd.com/repository/UOJ_1120.html) - [Revisão de Contrato](https://potigol.github.io/beecrowd/problemas/1100/#1120-revisao-de-contrato) *Strings*
-- [ ] [1121](https://resources.beecrowd.com/repository/UOJ_1121.html) - Robô Colecionador *Ad-Hoc*
-- [ ] [1122](https://resources.beecrowd.com/repository/UOJ_1122.html) - Livro-Caixa *Ad-Hoc*
-- [ ] [1123](https://resources.beecrowd.com/repository/UOJ_1123.html) - Desvio de Rota *Grafos*
+- [ ] [1121](https://resources.beecrowd.com/repository/UOJ_1121.html) - Robô Colecionador · *Ad-Hoc*
+- [ ] [1122](https://resources.beecrowd.com/repository/UOJ_1122.html) - Livro-Caixa · *Ad-Hoc*
+- [ ] [1123](https://resources.beecrowd.com/repository/UOJ_1123.html) - Desvio de Rota · *Grafos*
 - [x] [1124](https://resources.beecrowd.com/repository/UOJ_1124.html) - [Elevador](https://potigol.github.io/beecrowd/problemas/1100/#1124-elevador) *Geometria Computacional*
-- [ ] [1125](https://resources.beecrowd.com/repository/UOJ_1125.html) - Fórmula 1 *Ad-Hoc*
-- [ ] [1126](https://resources.beecrowd.com/repository/UOJ_1126.html) - Guerra nas Estrelas *Geometria Computacional*
-- [ ] [1127](https://resources.beecrowd.com/repository/UOJ_1127.html) - Plágio Musical *Ad-Hoc*
-- [ ] [1128](https://resources.beecrowd.com/repository/UOJ_1128.html) - Ir e Vir *Grafos*
+- [ ] [1125](https://resources.beecrowd.com/repository/UOJ_1125.html) - Fórmula 1 · *Ad-Hoc*
+- [ ] [1126](https://resources.beecrowd.com/repository/UOJ_1126.html) - Guerra nas Estrelas · *Geometria Computacional*
+- [ ] [1127](https://resources.beecrowd.com/repository/UOJ_1127.html) - Plágio Musical · *Ad-Hoc*
+- [ ] [1128](https://resources.beecrowd.com/repository/UOJ_1128.html) - Ir e Vir · *Grafos*
 - [x] [1129](https://resources.beecrowd.com/repository/UOJ_1129.html) - [Leitura Ótica](https://potigol.github.io/beecrowd/problemas/1100/#1129-leitura-otica) *Ad-Hoc*
-- [ ] [1130](https://resources.beecrowd.com/repository/UOJ_1130.html) - Jogo da Velha *Ad-Hoc*
+- [ ] [1130](https://resources.beecrowd.com/repository/UOJ_1130.html) - Jogo da Velha · *Ad-Hoc*
 - [x] [1131](https://resources.beecrowd.com/repository/UOJ_1131.html) - [Grenais](https://potigol.github.io/beecrowd/problemas/1100/#1131-grenais) *Iniciante*
 - [x] [1132](https://resources.beecrowd.com/repository/UOJ_1132.html) - [Múltiplos de 13](https://potigol.github.io/beecrowd/problemas/1100/#1132-multiplos-de-13) *Iniciante*
 - [x] [1133](https://resources.beecrowd.com/repository/UOJ_1133.html) - [Resto da Divisão](https://potigol.github.io/beecrowd/problemas/1100/#1133-resto-da-divisao) *Iniciante*
 - [x] [1134](https://resources.beecrowd.com/repository/UOJ_1134.html) - [Tipo de Combustível](https://potigol.github.io/beecrowd/problemas/1100/#1134-tipo-de-combustivel) *Iniciante*
-- [ ] [1135](https://resources.beecrowd.com/repository/UOJ_1135.html) - Colônia de Formigas *Grafos*
+- [ ] [1135](https://resources.beecrowd.com/repository/UOJ_1135.html) - Colônia de Formigas · *Grafos*
 - [x] [1136](https://resources.beecrowd.com/repository/UOJ_1136.html) - [Bingo!](https://potigol.github.io/beecrowd/problemas/1100/#1136-bingo) *Ad-Hoc*
-- [ ] [1137](https://resources.beecrowd.com/repository/UOJ_1137.html) - Pontos Cocirculares *Geometria Computacional*
+- [ ] [1137](https://resources.beecrowd.com/repository/UOJ_1137.html) - Pontos Cocirculares · *Geometria Computacional*
 - [x] [1138](https://resources.beecrowd.com/repository/UOJ_1138.html) - [Contagem de Dígitos](https://potigol.github.io/beecrowd/problemas/1100/#1138-contagem-de-digitos) *Matemática*
-- [ ] [1139](https://resources.beecrowd.com/repository/UOJ_1139.html) - Necessidades Elétricas *Ad-Hoc*
+- [ ] [1139](https://resources.beecrowd.com/repository/UOJ_1139.html) - Necessidades Elétricas · *Ad-Hoc*
 - [x] [1140](https://resources.beecrowd.com/repository/UOJ_1140.html) - [Flores Florescem da França](https://potigol.github.io/beecrowd/problemas/1100/#1140-flores-florescem-da-franca) *Ad-Hoc*
-- [ ] [1141](https://resources.beecrowd.com/repository/UOJ_1141.html) - Cultivando Strings *Strings*
+- [ ] [1141](https://resources.beecrowd.com/repository/UOJ_1141.html) - Cultivando Strings · *Strings*
 - [x] [1142](https://resources.beecrowd.com/repository/UOJ_1142.html) - [PUM](https://potigol.github.io/beecrowd/problemas/1100/#1142-pum) *Iniciante*
 - [x] [1143](https://resources.beecrowd.com/repository/UOJ_1143.html) - [Quadrado e ao Cubo](https://potigol.github.io/beecrowd/problemas/1100/#1143-quadrado-e-ao-cubo) *Iniciante*
 - [x] [1144](https://resources.beecrowd.com/repository/UOJ_1144.html) - [Sequência Lógica](https://potigol.github.io/beecrowd/problemas/1100/#1144-sequencia-logica) *Iniciante*
 - [x] [1145](https://resources.beecrowd.com/repository/UOJ_1145.html) - [Sequência Lógica 2](https://potigol.github.io/beecrowd/problemas/1100/#1145-sequencia-logica-2) *Iniciante*
 - [x] [1146](https://resources.beecrowd.com/repository/UOJ_1146.html) - [Sequências Crescentes](https://potigol.github.io/beecrowd/problemas/1100/#1146-sequencias-crescentes) *Iniciante*
-- [ ] [1147](https://resources.beecrowd.com/repository/UOJ_1147.html) - Fuga do Cavalo *Ad-Hoc*
-- [ ] [1148](https://resources.beecrowd.com/repository/UOJ_1148.html) - Países em Guerra *Grafos*
+- [ ] [1147](https://resources.beecrowd.com/repository/UOJ_1147.html) - Fuga do Cavalo · *Ad-Hoc*
+- [ ] [1148](https://resources.beecrowd.com/repository/UOJ_1148.html) - Países em Guerra · *Grafos*
 - [x] [1149](https://resources.beecrowd.com/repository/UOJ_1149.html) - [Somando Inteiros Consecutivos](https://potigol.github.io/beecrowd/problemas/1100/#1149-somando-inteiros-consecutivos) *Iniciante*
 - [x] [1150](https://resources.beecrowd.com/repository/UOJ_1150.html) - [Ultrapassando Z](https://potigol.github.io/beecrowd/problemas/1100/#1150-ultrapassando-z) *Iniciante*
 - [x] [1151](https://resources.beecrowd.com/repository/UOJ_1151.html) - [Fibonacci Fácil](https://potigol.github.io/beecrowd/problemas/1100/#1151-fibonacci-facil) *Iniciante*
-- [ ] [1152](https://resources.beecrowd.com/repository/UOJ_1152.html) - Estradas Escuras *Grafos*
+- [ ] [1152](https://resources.beecrowd.com/repository/UOJ_1152.html) - Estradas Escuras · *Grafos*
 - [x] [1153](https://resources.beecrowd.com/repository/UOJ_1153.html) - [Fatorial Simples](https://potigol.github.io/beecrowd/problemas/1100/#1153-fatorial-simples) *Iniciante*
 - [x] [1154](https://resources.beecrowd.com/repository/UOJ_1154.html) - [Idades](https://potigol.github.io/beecrowd/problemas/1100/#1154-idades) *Iniciante*
 - [x] [1155](https://resources.beecrowd.com/repository/UOJ_1155.html) - [Sequência S](https://potigol.github.io/beecrowd/problemas/1100/#1155-sequencia-s) *Iniciante*
@@ -67,7 +67,7 @@
 - [x] [1164](https://resources.beecrowd.com/repository/UOJ_1164.html) - [Número Perfeito](https://potigol.github.io/beecrowd/problemas/1100/#1164-numero-perfeito) *Iniciante*
 - [x] [1165](https://resources.beecrowd.com/repository/UOJ_1165.html) - [Número Primo](https://potigol.github.io/beecrowd/problemas/1100/#1165-numero-primo) *Iniciante*
 - [x] [1166](https://resources.beecrowd.com/repository/UOJ_1166.html) - [Torre de Hanoi, Novamente!](https://potigol.github.io/beecrowd/problemas/1100/#1166-torre-de-hanoi-novamente) *Paradigmas*
-- [ ] [1167](https://resources.beecrowd.com/repository/UOJ_1167.html) - Acampamento de Férias *Estruturas e Bibliotecas*
+- [ ] [1167](https://resources.beecrowd.com/repository/UOJ_1167.html) - Acampamento de Férias · *Estruturas e Bibliotecas*
 - [x] [1168](https://resources.beecrowd.com/repository/UOJ_1168.html) - [LED](https://potigol.github.io/beecrowd/problemas/1100/#1168-led) *Strings*
 - [x] [1169](https://resources.beecrowd.com/repository/UOJ_1169.html) - [Trigo no Tabuleiro](https://potigol.github.io/beecrowd/problemas/1100/#1169-trigo-no-tabuleiro) *Matemática*
 - [x] [1170](https://resources.beecrowd.com/repository/UOJ_1170.html) - [Blobs](https://potigol.github.io/beecrowd/problemas/1100/#1170-blobs) *Matemática*
@@ -91,10 +91,10 @@
 - [x] [1188](https://resources.beecrowd.com/repository/UOJ_1188.html) - [Área Inferior](https://potigol.github.io/beecrowd/problemas/1100/#1188-area-inferior) *Iniciante*
 - [x] [1189](https://resources.beecrowd.com/repository/UOJ_1189.html) - [Área Esquerda](https://potigol.github.io/beecrowd/problemas/1100/#1189-area-esquerda) *Iniciante*
 - [x] [1190](https://resources.beecrowd.com/repository/UOJ_1190.html) - [Área Direita](https://potigol.github.io/beecrowd/problemas/1100/#1190-area-direita) *Iniciante*
-- [ ] [1191](https://resources.beecrowd.com/repository/UOJ_1191.html) - Recuperação da Árvore *Grafos*
+- [ ] [1191](https://resources.beecrowd.com/repository/UOJ_1191.html) - Recuperação da Árvore · *Grafos*
 - [x] [1192](https://resources.beecrowd.com/repository/UOJ_1192.html) - [O jogo Matemático de Paula](https://potigol.github.io/beecrowd/problemas/1100/#1192-o-jogo-matematico-de-paula) *Ad-Hoc*
 - [x] [1193](https://resources.beecrowd.com/repository/UOJ_1193.html) - [Conversão entre Bases](https://potigol.github.io/beecrowd/problemas/1100/#1193-conversao-entre-bases) *Matemática*
-- [ ] [1194](https://resources.beecrowd.com/repository/UOJ_1194.html) - Prefixa, Infixa e Posfixa *Grafos*
+- [ ] [1194](https://resources.beecrowd.com/repository/UOJ_1194.html) - Prefixa, Infixa e Posfixa · *Grafos*
 - [x] [1195](https://resources.beecrowd.com/repository/UOJ_1195.html) - [Árvore Binária de Busca](https://potigol.github.io/beecrowd/problemas/1100/#1195-arvore-binaria-de-busca) *Grafos*
 - [x] [1196](https://resources.beecrowd.com/repository/UOJ_1196.html) - [WERTYU](https://potigol.github.io/beecrowd/problemas/1100/#1196-wertyu) *Ad-Hoc*
 - [x] [1197](https://resources.beecrowd.com/repository/UOJ_1197.html) - [Volta à Faculdade de Física](https://potigol.github.io/beecrowd/problemas/1100/#1197-volta-a-faculdade-de-fisica) *Matemática*

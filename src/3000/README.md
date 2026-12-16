@@ -1,93 +1,93 @@
 # Problemas 3000 (34/100)
 
 - [ ] [3000](https://resources.beecrowd.com/repository/UOJ_3000.html) - Maiores Salários do Departamento
-- [ ] [3001](https://resources.beecrowd.com/repository/UOJ_3001.html) - Update sem Where *SQL*
-- [ ] [3002](https://resources.beecrowd.com/repository/UOJ_3002.html) - Salve a Lilly! *Matemática*
-- [ ] [3003](https://resources.beecrowd.com/repository/UOJ_3003.html) - O Grupinho *Grafos*
+- [ ] [3001](https://resources.beecrowd.com/repository/UOJ_3001.html) - Update sem Where · *SQL*
+- [ ] [3002](https://resources.beecrowd.com/repository/UOJ_3002.html) - Salve a Lilly! · *Matemática*
+- [ ] [3003](https://resources.beecrowd.com/repository/UOJ_3003.html) - O Grupinho · *Grafos*
 - [x] [3004](https://resources.beecrowd.com/repository/UOJ_3004.html) - [Envelopes](https://potigol.github.io/beecrowd/problemas/3000/#3004-envelopes) *Matemática*
 - [x] [3005](https://resources.beecrowd.com/repository/UOJ_3005.html) - [Pilhas de Paralelepípedos](https://potigol.github.io/beecrowd/problemas/3000/#3005-pilhas-de-paralelepipedos) *Ad-Hoc*
-- [ ] [3006](https://resources.beecrowd.com/repository/UOJ_3006.html) - Passeio em Copacabana *Ad-Hoc*
-- [ ] [3007](https://resources.beecrowd.com/repository/UOJ_3007.html) - Lucas e Frobenius *Matemática*
-- [ ] [3008](https://resources.beecrowd.com/repository/UOJ_3008.html) - Numeração com Fósforos *Ad-Hoc*
-- [ ] [3009](https://resources.beecrowd.com/repository/UOJ_3009.html) - Dominós *Ad-Hoc*
-- [ ] [3010](https://resources.beecrowd.com/repository/UOJ_3010.html) - Binários Ambíguos *Ad-Hoc*
+- [ ] [3006](https://resources.beecrowd.com/repository/UOJ_3006.html) - Passeio em Copacabana · *Ad-Hoc*
+- [ ] [3007](https://resources.beecrowd.com/repository/UOJ_3007.html) - Lucas e Frobenius · *Matemática*
+- [ ] [3008](https://resources.beecrowd.com/repository/UOJ_3008.html) - Numeração com Fósforos · *Ad-Hoc*
+- [ ] [3009](https://resources.beecrowd.com/repository/UOJ_3009.html) - Dominós · *Ad-Hoc*
+- [ ] [3010](https://resources.beecrowd.com/repository/UOJ_3010.html) - Binários Ambíguos · *Ad-Hoc*
 - [x] [3011](https://resources.beecrowd.com/repository/UOJ_3011.html) - [Quebra-Cabeça Algébrico](https://potigol.github.io/beecrowd/problemas/3000/#3011-quebra-cabeca-algebrico) *Ad-Hoc*
-- [ ] [3012](https://resources.beecrowd.com/repository/UOJ_3012.html) - Ensinando Algoritmos *Ad-Hoc*
-- [ ] [3013](https://resources.beecrowd.com/repository/UOJ_3013.html) - Construir a Casa Perfeita *Ad-Hoc*
-- [ ] [3014](https://resources.beecrowd.com/repository/UOJ_3014.html) - Reduzir a Desigualdade *Ad-Hoc*
-- [ ] [3015](https://resources.beecrowd.com/repository/UOJ_3015.html) - Estrelas Deslumbrantes *Ad-Hoc*
-- [ ] [3016](https://resources.beecrowd.com/repository/UOJ_3016.html) - Bolo de Fruta-Ovo *Ad-Hoc*
-- [ ] [3017](https://resources.beecrowd.com/repository/UOJ_3017.html) - Fabricando Esculturas *Ad-Hoc*
-- [ ] [3018](https://resources.beecrowd.com/repository/UOJ_3018.html) - Colando Fotos *Ad-Hoc*
-- [ ] [3019](https://resources.beecrowd.com/repository/UOJ_3019.html) - Manter ou Continuar? *Ad-Hoc*
-- [ ] [3020](https://resources.beecrowd.com/repository/UOJ_3020.html) - Melhore o SPAM *Ad-Hoc*
-- [ ] [3021](https://resources.beecrowd.com/repository/UOJ_3021.html) - Gafanhoto Saltitante *Ad-Hoc*
-- [ ] [3022](https://resources.beecrowd.com/repository/UOJ_3022.html) - Conheça seus Aliens *Ad-Hoc*
-- [ ] [3023](https://resources.beecrowd.com/repository/UOJ_3023.html) - Alavancar MDT *Ad-Hoc*
+- [ ] [3012](https://resources.beecrowd.com/repository/UOJ_3012.html) - Ensinando Algoritmos · *Ad-Hoc*
+- [ ] [3013](https://resources.beecrowd.com/repository/UOJ_3013.html) - Construir a Casa Perfeita · *Ad-Hoc*
+- [ ] [3014](https://resources.beecrowd.com/repository/UOJ_3014.html) - Reduzir a Desigualdade · *Ad-Hoc*
+- [ ] [3015](https://resources.beecrowd.com/repository/UOJ_3015.html) - Estrelas Deslumbrantes · *Ad-Hoc*
+- [ ] [3016](https://resources.beecrowd.com/repository/UOJ_3016.html) - Bolo de Fruta-Ovo · *Ad-Hoc*
+- [ ] [3017](https://resources.beecrowd.com/repository/UOJ_3017.html) - Fabricando Esculturas · *Ad-Hoc*
+- [ ] [3018](https://resources.beecrowd.com/repository/UOJ_3018.html) - Colando Fotos · *Ad-Hoc*
+- [ ] [3019](https://resources.beecrowd.com/repository/UOJ_3019.html) - Manter ou Continuar? · *Ad-Hoc*
+- [ ] [3020](https://resources.beecrowd.com/repository/UOJ_3020.html) - Melhore o SPAM · *Ad-Hoc*
+- [ ] [3021](https://resources.beecrowd.com/repository/UOJ_3021.html) - Gafanhoto Saltitante · *Ad-Hoc*
+- [ ] [3022](https://resources.beecrowd.com/repository/UOJ_3022.html) - Conheça seus Aliens · *Ad-Hoc*
+- [ ] [3023](https://resources.beecrowd.com/repository/UOJ_3023.html) - Alavancar MDT · *Ad-Hoc*
 - [x] [3024](https://resources.beecrowd.com/repository/UOJ_3024.html) - [Cordilheiras](https://potigol.github.io/beecrowd/problemas/3000/#3024-cordilheiras) *Ad-Hoc*
-- [ ] [3025](https://resources.beecrowd.com/repository/UOJ_3025.html) - Coletor *Ad-Hoc*
-- [ ] [3026](https://resources.beecrowd.com/repository/UOJ_3026.html) - Número Inteiro Periódico *Matemática*
-- [ ] [3027](https://resources.beecrowd.com/repository/UOJ_3027.html) - Plano de Treino *Grafos*
-- [ ] [3028](https://resources.beecrowd.com/repository/UOJ_3028.html) - Bubble Reactor *Grafos*
-- [ ] [3029](https://resources.beecrowd.com/repository/UOJ_3029.html) - Função Composição *Matemática*
-- [ ] [3030](https://resources.beecrowd.com/repository/UOJ_3030.html) - Transformadores de Salto *Ad-Hoc*
-- [ ] [3031](https://resources.beecrowd.com/repository/UOJ_3031.html) - Xor Spanning Tree *Grafos*
-- [ ] [3032](https://resources.beecrowd.com/repository/UOJ_3032.html) - Tuplas do Produto *Ad-Hoc*
-- [ ] [3033](https://resources.beecrowd.com/repository/UOJ_3033.html) - Ajude Maria *Ad-Hoc*
+- [ ] [3025](https://resources.beecrowd.com/repository/UOJ_3025.html) - Coletor · *Ad-Hoc*
+- [ ] [3026](https://resources.beecrowd.com/repository/UOJ_3026.html) - Número Inteiro Periódico · *Matemática*
+- [ ] [3027](https://resources.beecrowd.com/repository/UOJ_3027.html) - Plano de Treino · *Grafos*
+- [ ] [3028](https://resources.beecrowd.com/repository/UOJ_3028.html) - Bubble Reactor · *Grafos*
+- [ ] [3029](https://resources.beecrowd.com/repository/UOJ_3029.html) - Função Composição · *Matemática*
+- [ ] [3030](https://resources.beecrowd.com/repository/UOJ_3030.html) - Transformadores de Salto · *Ad-Hoc*
+- [ ] [3031](https://resources.beecrowd.com/repository/UOJ_3031.html) - Xor Spanning Tree · *Grafos*
+- [ ] [3032](https://resources.beecrowd.com/repository/UOJ_3032.html) - Tuplas do Produto · *Ad-Hoc*
+- [ ] [3033](https://resources.beecrowd.com/repository/UOJ_3033.html) - Ajude Maria · *Ad-Hoc*
 - [x] [3034](https://resources.beecrowd.com/repository/UOJ_3034.html) - [O Caso Douglas](https://potigol.github.io/beecrowd/problemas/3000/#3034-o-caso-douglas) *Ad-Hoc*
-- [ ] [3035](https://resources.beecrowd.com/repository/UOJ_3035.html) - Fabrica de Peças *Ad-Hoc*
+- [ ] [3035](https://resources.beecrowd.com/repository/UOJ_3035.html) - Fabrica de Peças · *Ad-Hoc*
 - [x] [3036](https://resources.beecrowd.com/repository/UOJ_3036.html) - [Cor da Camisa](https://potigol.github.io/beecrowd/problemas/3000/#3036-cor-da-camisa) *Matemática*
 - [x] [3037](https://resources.beecrowd.com/repository/UOJ_3037.html) - [Jogando Dardos Por Distância](https://potigol.github.io/beecrowd/problemas/3000/#3037-jogando-dardos-por-distancia) *Iniciante*
 - [x] [3038](https://resources.beecrowd.com/repository/UOJ_3038.html) - [Carta de Natal Criptografada](https://potigol.github.io/beecrowd/problemas/3000/#3038-carta-de-natal-criptografada) *Strings*
 - [x] [3039](https://resources.beecrowd.com/repository/UOJ_3039.html) - [Brinquedos do Papai Noel](https://potigol.github.io/beecrowd/problemas/3000/#3039-brinquedos-do-papai-noel) *Iniciante*
 - [x] [3040](https://resources.beecrowd.com/repository/UOJ_3040.html) - [A Árvore de Natal](https://potigol.github.io/beecrowd/problemas/3000/#3040-a-arvore-de-natal) *Iniciante*
-- [ ] [3041](https://resources.beecrowd.com/repository/UOJ_3041.html) - Distribuição de Artigos *Ad-Hoc*
+- [ ] [3041](https://resources.beecrowd.com/repository/UOJ_3041.html) - Distribuição de Artigos · *Ad-Hoc*
 - [x] [3042](https://resources.beecrowd.com/repository/UOJ_3042.html) - [Desviando de Árvores de Natal](https://potigol.github.io/beecrowd/problemas/3000/#3042-desviando-de-arvores-de-natal) *Paradigmas*
 - [x] [3043](https://resources.beecrowd.com/repository/UOJ_3043.html) - [Festa Junina](https://potigol.github.io/beecrowd/problemas/3000/#3043-festa-junina) *Grafos*
-- [ ] [3044](https://resources.beecrowd.com/repository/UOJ_3044.html) - Manutenção *Grafos*
-- [ ] [3045](https://resources.beecrowd.com/repository/UOJ_3045.html) - Parque Jurássico *Estruturas e Bibliotecas*
+- [ ] [3044](https://resources.beecrowd.com/repository/UOJ_3044.html) - Manutenção · *Grafos*
+- [ ] [3045](https://resources.beecrowd.com/repository/UOJ_3045.html) - Parque Jurássico · *Estruturas e Bibliotecas*
 - [x] [3046](https://resources.beecrowd.com/repository/UOJ_3046.html) - [Dominó](https://potigol.github.io/beecrowd/problemas/3000/#3046-domino) *Iniciante* :material-alpha-j-circle-outline:
 - [x] [3047](https://resources.beecrowd.com/repository/UOJ_3047.html) - [A idade de Dona Mônica](https://potigol.github.io/beecrowd/problemas/3000/#3047-a-idade-de-dona-monica) *Iniciante* :material-alpha-j-circle-outline: :material-numeric-1-circle-outline: :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
 - [x] [3048](https://resources.beecrowd.com/repository/UOJ_3048.html) - [Sequência Secreta](https://potigol.github.io/beecrowd/problemas/3000/#3048-sequencia-secreta) *Ad-Hoc* :material-alpha-j-circle-outline:
 - [x] [3049](https://resources.beecrowd.com/repository/UOJ_3049.html) - [Nota Cortada](https://potigol.github.io/beecrowd/problemas/3000/#3049-nota-cortada) *Matemática* :material-numeric-1-circle-outline:
 - [x] [3050](https://resources.beecrowd.com/repository/UOJ_3050.html) - [Distância Entre Amigos](https://potigol.github.io/beecrowd/problemas/3000/#3050-distancia-entre-amigos) *Ad-Hoc* :material-numeric-1-circle-outline:
-- [ ] [3051](https://resources.beecrowd.com/repository/UOJ_3051.html) - Soma *Paradigmas* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
-- [ ] [3052](https://resources.beecrowd.com/repository/UOJ_3052.html) - Chuva *Ad-Hoc* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
+- [ ] [3051](https://resources.beecrowd.com/repository/UOJ_3051.html) - Soma · *Paradigmas* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
+- [ ] [3052](https://resources.beecrowd.com/repository/UOJ_3052.html) - Chuva · *Ad-Hoc* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
 - [x] [3053](https://resources.beecrowd.com/repository/UOJ_3053.html) - [Jogo Dos Copos](https://potigol.github.io/beecrowd/problemas/3000/#3053-jogo-dos-copos) *Iniciante* :material-alpha-j-circle-outline:
-- [ ] [3054](https://resources.beecrowd.com/repository/UOJ_3054.html) - Matriz Super-legal *Ad-Hoc* :material-numeric-1-circle-outline: :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
+- [ ] [3054](https://resources.beecrowd.com/repository/UOJ_3054.html) - Matriz Super-legal · *Ad-Hoc* :material-numeric-1-circle-outline: :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
 - [x] [3055](https://resources.beecrowd.com/repository/UOJ_3055.html) - [Nota Esquecida](https://potigol.github.io/beecrowd/problemas/3000/#3055-nota-esquecida) *Iniciante* :material-alpha-j-circle-outline: :material-numeric-1-circle-outline:
 - [x] [3056](https://resources.beecrowd.com/repository/UOJ_3056.html) - [Ponto do Meio](https://potigol.github.io/beecrowd/problemas/3000/#3056-ponto-do-meio) *Ad-Hoc* :material-numeric-1-circle-outline:
-- [ ] [3057](https://resources.beecrowd.com/repository/UOJ_3057.html) - Detetive *Ad-Hoc* :material-numeric-2-circle-outline:
+- [ ] [3057](https://resources.beecrowd.com/repository/UOJ_3057.html) - Detetive · *Ad-Hoc* :material-numeric-2-circle-outline:
 - [x] [3058](https://resources.beecrowd.com/repository/UOJ_3058.html) - [Supermercado](https://potigol.github.io/beecrowd/problemas/3000/#3058-supermercado) *Ad-Hoc* :material-numeric-2-circle-outline: :material-alpha-s-circle-outline:
 - [x] [3059](https://resources.beecrowd.com/repository/UOJ_3059.html) - [Pares de Números](https://potigol.github.io/beecrowd/problemas/3000/#3059-pares-de-numeros) *Ad-Hoc* :material-alpha-j-circle-outline:
 - [x] [3060](https://resources.beecrowd.com/repository/UOJ_3060.html) - [Parcelamento Sem Juros](https://potigol.github.io/beecrowd/problemas/3000/#3060-parcelamento-sem-juros) *Ad-Hoc* :material-alpha-j-circle-outline: :material-numeric-1-circle-outline:
-- [ ] [3061](https://resources.beecrowd.com/repository/UOJ_3061.html) - Manchas de Pele *Grafos* :material-alpha-j-circle-outline: :material-numeric-1-circle-outline:
-- [ ] [3062](https://resources.beecrowd.com/repository/UOJ_3062.html) - Coleção de Upas *Ad-Hoc* :material-numeric-1-circle-outline:
-- [ ] [3063](https://resources.beecrowd.com/repository/UOJ_3063.html) - Linhas de Ônibus *Ad-Hoc* :material-numeric-1-circle-outline:
-- [ ] [3064](https://resources.beecrowd.com/repository/UOJ_3064.html) - Elástico *Geometria Computacional*
+- [ ] [3061](https://resources.beecrowd.com/repository/UOJ_3061.html) - Manchas de Pele · *Grafos* :material-alpha-j-circle-outline: :material-numeric-1-circle-outline:
+- [ ] [3062](https://resources.beecrowd.com/repository/UOJ_3062.html) - Coleção de Upas · *Ad-Hoc* :material-numeric-1-circle-outline:
+- [ ] [3063](https://resources.beecrowd.com/repository/UOJ_3063.html) - Linhas de Ônibus · *Ad-Hoc* :material-numeric-1-circle-outline:
+- [ ] [3064](https://resources.beecrowd.com/repository/UOJ_3064.html) - Elástico · *Geometria Computacional*
 - [x] [3065](https://resources.beecrowd.com/repository/UOJ_3065.html) - [Calculando](https://potigol.github.io/beecrowd/problemas/3000/#3065-calculando) *Iniciante*
 - [ ] [3066](https://resources.beecrowd.com/repository/UOJ_3066.html) - Dengue
-- [ ] [3067](https://resources.beecrowd.com/repository/UOJ_3067.html) - Dominó *Grafos*
+- [ ] [3067](https://resources.beecrowd.com/repository/UOJ_3067.html) - Dominó · *Grafos*
 - [x] [3068](https://resources.beecrowd.com/repository/UOJ_3068.html) - [Meteoros](https://potigol.github.io/beecrowd/problemas/3000/#3068-meteoros) *Geometria Computacional*
-- [ ] [3069](https://resources.beecrowd.com/repository/UOJ_3069.html) - Sorvete *Estruturas e Bibliotecas*
-- [ ] [3070](https://resources.beecrowd.com/repository/UOJ_3070.html) - Autoestradas HyperspaceTM *Grafos*
-- [ ] [3071](https://resources.beecrowd.com/repository/UOJ_3071.html) - Melhor Ranking *Ad-Hoc*
-- [ ] [3072](https://resources.beecrowd.com/repository/UOJ_3072.html) - Namoro *Grafos*
-- [ ] [3073](https://resources.beecrowd.com/repository/UOJ_3073.html) - Vetores *Paradigmas*
-- [ ] [3074](https://resources.beecrowd.com/repository/UOJ_3074.html) - Consultas em Uma Array *Ad-Hoc*
-- [ ] [3075](https://resources.beecrowd.com/repository/UOJ_3075.html) - Cassinos e Viagem *Grafos*
+- [ ] [3069](https://resources.beecrowd.com/repository/UOJ_3069.html) - Sorvete · *Estruturas e Bibliotecas*
+- [ ] [3070](https://resources.beecrowd.com/repository/UOJ_3070.html) - Autoestradas HyperspaceTM · *Grafos*
+- [ ] [3071](https://resources.beecrowd.com/repository/UOJ_3071.html) - Melhor Ranking · *Ad-Hoc*
+- [ ] [3072](https://resources.beecrowd.com/repository/UOJ_3072.html) - Namoro · *Grafos*
+- [ ] [3073](https://resources.beecrowd.com/repository/UOJ_3073.html) - Vetores · *Paradigmas*
+- [ ] [3074](https://resources.beecrowd.com/repository/UOJ_3074.html) - Consultas em Uma Array · *Ad-Hoc*
+- [ ] [3075](https://resources.beecrowd.com/repository/UOJ_3075.html) - Cassinos e Viagem · *Grafos*
 - [x] [3076](https://resources.beecrowd.com/repository/UOJ_3076.html) - [Exercício de História](https://potigol.github.io/beecrowd/problemas/3000/#3076-exercicio-de-historia) *Iniciante*
-- [ ] [3077](https://resources.beecrowd.com/repository/UOJ_3077.html) - Distribuindo Pequis *Ad-Hoc*
-- [ ] [3078](https://resources.beecrowd.com/repository/UOJ_3078.html) - Só o Ouro *Matemática*
-- [ ] [3079](https://resources.beecrowd.com/repository/UOJ_3079.html) - Rua Iluminada *Matemática*
-- [ ] [3080](https://resources.beecrowd.com/repository/UOJ_3080.html) - Proteja os Dados *Strings*
-- [ ] [3081](https://resources.beecrowd.com/repository/UOJ_3081.html) - Órbita *Geometria Computacional*
-- [ ] [3082](https://resources.beecrowd.com/repository/UOJ_3082.html) - Matador De Onça Mutante *Grafos*
-- [ ] [3083](https://resources.beecrowd.com/repository/UOJ_3083.html) - Emreh, Liug E As Strings *Strings*
+- [ ] [3077](https://resources.beecrowd.com/repository/UOJ_3077.html) - Distribuindo Pequis · *Ad-Hoc*
+- [ ] [3078](https://resources.beecrowd.com/repository/UOJ_3078.html) - Só o Ouro · *Matemática*
+- [ ] [3079](https://resources.beecrowd.com/repository/UOJ_3079.html) - Rua Iluminada · *Matemática*
+- [ ] [3080](https://resources.beecrowd.com/repository/UOJ_3080.html) - Proteja os Dados · *Strings*
+- [ ] [3081](https://resources.beecrowd.com/repository/UOJ_3081.html) - Órbita · *Geometria Computacional*
+- [ ] [3082](https://resources.beecrowd.com/repository/UOJ_3082.html) - Matador De Onça Mutante · *Grafos*
+- [ ] [3083](https://resources.beecrowd.com/repository/UOJ_3083.html) - Emreh, Liug E As Strings · *Strings*
 - [x] [3084](https://resources.beecrowd.com/repository/UOJ_3084.html) - [Relógio Antigo](https://potigol.github.io/beecrowd/problemas/3000/#3084-relogio-antigo) *Iniciante*
-- [ ] [3085](https://resources.beecrowd.com/repository/UOJ_3085.html) - O Grande Dia *Ad-Hoc*
-- [ ] [3086](https://resources.beecrowd.com/repository/UOJ_3086.html) - O Cavaleiro Jedi Guilherme *Paradigmas*
-- [ ] [3087](https://resources.beecrowd.com/repository/UOJ_3087.html) - O Padawan Jorge *Ad-Hoc*
+- [ ] [3085](https://resources.beecrowd.com/repository/UOJ_3085.html) - O Grande Dia · *Ad-Hoc*
+- [ ] [3086](https://resources.beecrowd.com/repository/UOJ_3086.html) - O Cavaleiro Jedi Guilherme · *Paradigmas*
+- [ ] [3087](https://resources.beecrowd.com/repository/UOJ_3087.html) - O Padawan Jorge · *Ad-Hoc*
 - [x] [3088](https://resources.beecrowd.com/repository/UOJ_3088.html) - [Correção de Texto](https://potigol.github.io/beecrowd/problemas/3000/#3088-correcao-de-texto) *Strings*
 - [x] [3089](https://resources.beecrowd.com/repository/UOJ_3089.html) - [Presentes de Natal](https://potigol.github.io/beecrowd/problemas/3000/#3089-presentes-de-natal) *Iniciante*
 - [x] [3090](https://resources.beecrowd.com/repository/UOJ_3090.html) - [Campo de Batalha](https://potigol.github.io/beecrowd/problemas/3000/#3090-campo-de-batalha) *Ad-Hoc*
@@ -95,8 +95,8 @@
 - [x] [3092](https://resources.beecrowd.com/repository/UOJ_3092.html) - [Truco da Galera 2.0](https://potigol.github.io/beecrowd/problemas/3000/#3092-truco-da-galera-20) *Ad-Hoc*
 - [x] [3093](https://resources.beecrowd.com/repository/UOJ_3093.html) - [Truco da Galera 1.0](https://potigol.github.io/beecrowd/problemas/3000/#3093-truco-da-galera-10) *Ad-Hoc*
 - [x] [3094](https://resources.beecrowd.com/repository/UOJ_3094.html) - [Truco da Galera 3.0](https://potigol.github.io/beecrowd/problemas/3000/#3094-truco-da-galera-30) *Ad-Hoc*
-- [ ] [3095](https://resources.beecrowd.com/repository/UOJ_3095.html) - Pudim dos Guerreiros *Paradigmas*
-- [ ] [3096](https://resources.beecrowd.com/repository/UOJ_3096.html) - Overflow *Matemática*
-- [ ] [3097](https://resources.beecrowd.com/repository/UOJ_3097.html) - Um Desafio Simples *Estruturas e Bibliotecas*
-- [ ] [3098](https://resources.beecrowd.com/repository/UOJ_3098.html) - Plíndromo *Paradigmas*
-- [ ] [3099](https://resources.beecrowd.com/repository/UOJ_3099.html) - O Problema do 7 x 1 *Matemática*
+- [ ] [3095](https://resources.beecrowd.com/repository/UOJ_3095.html) - Pudim dos Guerreiros · *Paradigmas*
+- [ ] [3096](https://resources.beecrowd.com/repository/UOJ_3096.html) - Overflow · *Matemática*
+- [ ] [3097](https://resources.beecrowd.com/repository/UOJ_3097.html) - Um Desafio Simples · *Estruturas e Bibliotecas*
+- [ ] [3098](https://resources.beecrowd.com/repository/UOJ_3098.html) - Plíndromo · *Paradigmas*
+- [ ] [3099](https://resources.beecrowd.com/repository/UOJ_3099.html) - O Problema do 7 x 1 · *Matemática*
